@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
-<title id="title">Anantha's Featured Data Science Projects</title>
-<desc id="desc">An animated showcase cycling through six featured projects.</desc>
+<title id="title">Anantha's Data Science Project Showcase</title>
+<desc id="desc">An animated showcase cycling through all fifteen portfolio projects with equal visual treatment.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a3a"/><stop offset=".55" stop-color="#312e81"/><stop offset="1" stop-color="#075985"/></linearGradient>
  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
  <style>
  .slide{opacity:0;animation:show 45s linear infinite}
- @keyframes show{0%,16.666%{opacity:1}16.667%,100%{opacity:0}}
+ @keyframes show{0%,6.666%{opacity:1}6.667%,100%{opacity:0}}
  .kicker{font:600 15px Arial,sans-serif;letter-spacing:3px;fill:#67e8f9}
- .heading{font:700 29px Arial,sans-serif;fill:#fff}
+ .heading{font:700 27px Arial,sans-serif;fill:#fff}
  .desc{font:18px Arial,sans-serif;fill:#dbeafe}
  .tech{font:600 15px Arial,sans-serif;fill:#c4b5fd}
  .number{font:700 16px Arial,sans-serif;fill:#fff}
@@ -17,48 +17,111 @@
 <rect width="1000" height="330" rx="24" fill="url(#bg)"/>
 <circle cx="900" cy="40" r="150" fill="#38bdf8" opacity=".08"/><circle cx="70" cy="300" r="180" fill="#a78bfa" opacity=".08"/>
 <rect x="28" y="26" width="944" height="278" rx="18" fill="none" stroke="#93c5fd" stroke-opacity=".35"/>
-<text x="58" y="65" class="kicker">FEATURED PROJECTS  •  DATA SCIENCE &amp; MACHINE LEARNING</text>
+<text x="58" y="65" class="kicker">PROJECT SHOWCASE  •  ALL PROJECTS</text>
 <rect x="58" y="86" width="884" height="2" rx="1" fill="url(#accent)"/>
 <g class="slide" style="animation-delay:0s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 01</text>
+ <text x="60" y="132" class="kicker">PROJECT 01 OF 15</text>
  <text x="60" y="190" class="heading">Customer Churn Prediction using ANN</text>
- <text x="60" y="231" class="desc">Compare neural-network and machine-learning approaches to customer churn.</text>
- <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  ANN  •  SCIKIT-LEARN</text>
- <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">01/06</text>
+ <text x="60" y="231" class="desc">Predict customer churn with neural-network and model-comparison workflows.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  ANN</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">01/15</text>
 </g>
-<g class="slide" style="animation-delay:7.5s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 02</text>
+<g class="slide" style="animation-delay:3s">
+ <text x="60" y="132" class="kicker">PROJECT 02 OF 15</text>
  <text x="60" y="190" class="heading">Customer Segmentation using K-Means</text>
- <text x="60" y="231" class="desc">Explore customer groups through behavioural features and clustering.</text>
+ <text x="60" y="231" class="desc">Explore customer groups and behavioural patterns through clustering.</text>
  <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  K-MEANS</text>
- <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">02/06</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">02/15</text>
+</g>
+<g class="slide" style="animation-delay:6s">
+ <text x="60" y="132" class="kicker">PROJECT 03 OF 15</text>
+ <text x="60" y="190" class="heading">Credit Card Fraud Detection</text>
+ <text x="60" y="231" class="desc">Study imbalanced transaction data and fraud-classification methods.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  CLASSIFICATION  •  SMOTE</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">03/15</text>
+</g>
+<g class="slide" style="animation-delay:9s">
+ <text x="60" y="132" class="kicker">PROJECT 04 OF 15</text>
+ <text x="60" y="190" class="heading">Dog vs Cat Image Classification</text>
+ <text x="60" y="231" class="desc">Classify animal images using a convolutional neural network.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  TENSORFLOW  •  CNN</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">04/15</text>
+</g>
+<g class="slide" style="animation-delay:12s">
+ <text x="60" y="132" class="kicker">PROJECT 05 OF 15</text>
+ <text x="60" y="190" class="heading">Retail Demand Forecasting</text>
+ <text x="60" y="231" class="desc">Analyse historical retail sales and evaluate short-horizon forecasts.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  TIME SERIES  •  ARIMA</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">05/15</text>
 </g>
 <g class="slide" style="animation-delay:15s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 03</text>
+ <text x="60" y="132" class="kicker">PROJECT 06 OF 15</text>
+ <text x="60" y="190" class="heading">Sales Forecasting using Prophet</text>
+ <text x="60" y="231" class="desc">Forecast aggregate store sales using Prophet and a seasonal baseline.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  PROPHET  •  FORECASTING</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">06/15</text>
+</g>
+<g class="slide" style="animation-delay:18s">
+ <text x="60" y="132" class="kicker">PROJECT 07 OF 15</text>
+ <text x="60" y="190" class="heading">Titanic Survival Prediction</text>
+ <text x="60" y="231" class="desc">Explore passenger data and build a survival classification model.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  CLASSIFICATION</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">07/15</text>
+</g>
+<g class="slide" style="animation-delay:21s">
+ <text x="60" y="132" class="kicker">PROJECT 08 OF 15</text>
+ <text x="60" y="190" class="heading">Stock Price Forecasting using ARIMA/SARIMA</text>
+ <text x="60" y="231" class="desc">Compare statistical time-series models on historical stock prices.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  STATSMODELS  •  ARIMA</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">08/15</text>
+</g>
+<g class="slide" style="animation-delay:24s">
+ <text x="60" y="132" class="kicker">PROJECT 09 OF 15</text>
+ <text x="60" y="190" class="heading">Personal Portfolio Website</text>
+ <text x="60" y="231" class="desc">Present projects, skills, and profile information through a website.</text>
+ <text x="60" y="270" class="tech">WEB DEVELOPMENT  •  PORTFOLIO</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">09/15</text>
+</g>
+<g class="slide" style="animation-delay:27s">
+ <text x="60" y="132" class="kicker">PROJECT 10 OF 15</text>
  <text x="60" y="190" class="heading">Predicting Customer Buying Behavior</text>
  <text x="60" y="231" class="desc">Analyse booking attributes and predict completed customer bookings.</text>
- <text x="60" y="270" class="tech">PYTHON  •  FEATURE ENGINEERING  •  CLASSIFICATION</text>
- <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">03/06</text>
-</g>
-<g class="slide" style="animation-delay:22.5s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 04</text>
- <text x="60" y="190" class="heading">Retail Demand Forecasting</text>
- <text x="60" y="231" class="desc">Explore retail sales patterns and evaluate short-horizon forecasts.</text>
- <text x="60" y="270" class="tech">PYTHON  •  TIME SERIES  •  ARIMA / PROPHET</text>
- <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">04/06</text>
+ <text x="60" y="270" class="tech">PYTHON  •  FEATURE ENGINEERING  •  ML</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">10/15</text>
 </g>
 <g class="slide" style="animation-delay:30s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 05</text>
- <text x="60" y="190" class="heading">Stock Price Forecasting: ARIMA &amp; SARIMA</text>
- <text x="60" y="231" class="desc">Study historical price patterns and compare statistical forecasts.</text>
- <text x="60" y="270" class="tech">PYTHON  •  STATSMODELS  •  TIME SERIES</text>
- <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">05/06</text>
+ <text x="60" y="132" class="kicker">PROJECT 11 OF 15</text>
+ <text x="60" y="190" class="heading">PowerCo Churn Prediction</text>
+ <text x="60" y="231" class="desc">Explore a customer churn case study using synthetic practice data.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  CUSTOMER ANALYTICS  •  ML</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">11/15</text>
 </g>
-<g class="slide" style="animation-delay:37.5s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 06</text>
- <text x="60" y="190" class="heading">Dog vs Cat Image Classification using CNN</text>
- <text x="60" y="231" class="desc">Build an image-classification workflow with a convolutional neural network.</text>
- <text x="60" y="270" class="tech">PYTHON  •  TENSORFLOW  •  KERAS  •  CNN</text>
- <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">06/06</text>
+<g class="slide" style="animation-delay:33s">
+ <text x="60" y="132" class="kicker">PROJECT 12 OF 15</text>
+ <text x="60" y="190" class="heading">Flower and Breast Cancer Classification</text>
+ <text x="60" y="231" class="desc">Compare classification approaches on two benchmark datasets.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  CLASSIFICATION  •  SCIKIT-LEARN</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">12/15</text>
+</g>
+<g class="slide" style="animation-delay:36s">
+ <text x="60" y="132" class="kicker">PROJECT 13 OF 15</text>
+ <text x="60" y="190" class="heading">Customer Clustering for Business Strategy</text>
+ <text x="60" y="231" class="desc">Explore customer groups and clustering-based business insights.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  K-MEANS  •  CLUSTERING</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">13/15</text>
+</g>
+<g class="slide" style="animation-delay:39s">
+ <text x="60" y="132" class="kicker">PROJECT 14 OF 15</text>
+ <text x="60" y="190" class="heading">Car Mileage and Diamond Price Prediction</text>
+ <text x="60" y="231" class="desc">Demonstrate regression workflows for mileage and price estimates.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  REGRESSION  •  SCIKIT-LEARN</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">14/15</text>
+</g>
+<g class="slide" style="animation-delay:42s">
+ <text x="60" y="132" class="kicker">PROJECT 15 OF 15</text>
+ <text x="60" y="190" class="heading">Data Science Internship Projects</text>
+ <text x="60" y="231" class="desc">Browse practical exercises completed during data science training.</text>
+ <text x="60" y="270" class="tech">PYTHON  •  DATA SCIENCE  •  ANALYSIS</text>
+ <rect x="850" y="250" width="70" height="30" rx="15" fill="url(#accent)"/><text x="885" y="270" text-anchor="middle" class="number">15/15</text>
 </g>
 </svg>
