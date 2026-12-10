@@ -3,11 +3,11 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,45:4f46e5,100:0891b2&height=190&section=header&text=Anantha%20Reddy%20Gorla&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Anantha Reddy Gorla profile banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Junior+Data+Scientist" alt="Animated profile headline">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Data+Science+%7C+Machine+Learning;Python+%7C+SQL+%7C+Data+Analytics;Building+Practical+Data+Projects" alt="Animated profile headline">
 
-### Aspiring Data Scientist | Python | SQL | Machine Learning
+### Data Science | Machine Learning | Python | SQL
 
-I work on practical data projects involving data cleaning, exploratory analysis, predictive modelling, and visualisation. I enjoy learning by building and improving real-world projects.
+I am an aspiring Data Scientist with hands-on project experience in data analysis, machine learning, customer analytics, and time-series forecasting. I use Python and SQL to explore datasets, build predictive models, evaluate results, and communicate insights through clear visualisations. I am actively developing my skills through practical projects and looking for an entry-level opportunity to contribute and grow.
 
 <p>
 <a href="https://linkedin.com/in/anantha23"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -22,9 +22,10 @@ I work on practical data projects involving data cleaning, exploratory analysis,
 ## About Me
 - 🎓 B.Tech in **Electrical and Electronics Engineering** from Vignan's Lara Institute of Technology and Science.
 - 📊 Completed Data Science training at **Dataminds Institute**.
-- 🐍 Interested in Python programming, SQL, data analysis, and machine learning.
-- 🤖 Exploring AI/ML, predictive modelling, and practical data-driven solutions.
-- 🌱 Improving my coding, analytical thinking, and problem-solving skills through projects.
+- 🐍 Work with Python, SQL, Pandas, NumPy, and data visualisation tools.
+- 🤖 Build and explore machine learning models for classification, clustering, and forecasting.
+- 📈 Focus on data cleaning, exploratory analysis, model evaluation, and communicating useful insights.
+- 🌱 Continuously strengthening my coding, analytical thinking, and problem-solving skills through hands-on projects.
 - 🤝 Open to entry-level opportunities, collaboration, and continuous learning.
 
 ## Tech Stack
