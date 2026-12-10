@@ -53,16 +53,20 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 </div>
 
-## Projects
+## Animated Project Showcase
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=20261210-15projects" alt="All fifteen portfolio projects displayed together in a static grid" width="100%">
-  <p><i>All 15 projects displayed together • Equal layout and styling</i></p>
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg" alt="Animated showcase cycling through my 15 projects" width="100%">
+  <p><i>15 repositories • Data Science • Machine Learning • Forecasting • AI</i></p>
 </div>
+
+## All Projects
+
+Explore all my project repositories below. The showcase above cycles through each project; use these links to open the individual repositories.
 
 | # | Project | Focus |
 |---:|---|---|
-| 1 | [Customer Churn Prediction using ANN](https://github.com/anantha223/Customer-Churn-Prediction-using-ANN) | Customer analytics • ANN • model comparison |
+| 1 | [Customer Churn Prediction using ANN](https://github.com/anantha223/Customer-Churn-Prediction-using-ANN) | Churn prediction • ANN • model comparison |
 | 2 | [Customer Segmentation using K-Means](https://github.com/anantha223/Customer-Segmentation-using-K-Means) | Customer analytics • clustering |
 | 3 | [Credit Card Fraud Detection](https://github.com/anantha223/Credit-Card-Fraud-Detection) | Fraud detection • classification |
 | 4 | [Dog vs Cat Image Classification](https://github.com/anantha223/-Dog-vs-Cat-Image-Classification-using-Deep-Learning) | Deep learning • CNN • image classification |
@@ -72,11 +76,11 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 | 8 | [Stock Price Forecasting using ARIMA/SARIMA](https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA) | Time series • statistical forecasting |
 | 9 | [Personal Portfolio Website](https://github.com/anantha223/my---portfolio) | Portfolio • web development |
 | 10 | [Predicting Customer Buying Behavior](https://github.com/anantha223/Predicting-Customer-Buying-Behavior) | Customer analytics • prediction |
-| 11 | [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Business case study • churn analysis |
-| 12 | [Flower and Breast Cancer Classification](https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors) | Classification • predictive modelling |
+| 11 | [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Business case study • churn |
+| 12 | [Flower and Tumor Classification](https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors) | Classification • predictive modelling |
 | 13 | [Customer Clustering for Business Strategy](https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy) | K-Means • customer segmentation |
 | 14 | [Car Mileage and Diamond Price Prediction](https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price) | Regression • price prediction |
-| 15 | [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Data Science • practical exercises |
+| 15 | [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Data Science practice projects |
 
 ## Education
 **B.Tech — Electrical and Electronics Engineering**  
