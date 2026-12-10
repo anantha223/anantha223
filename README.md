@@ -27,16 +27,30 @@ I work on practical data projects involving data cleaning, exploratory analysis,
 - 🌱 Improving my coding, analytical thinking, and problem-solving skills through projects.
 - 🤝 Open to entry-level opportunities, collaboration, and continuous learning.
 
-## Technical Skills
-| Area | Skills |
-|---|---|
-| Programming | Python, SQL |
-| Data Analysis | Pandas, NumPy, data cleaning, exploratory data analysis |
-| Visualisation | Matplotlib, Seaborn, Plotly, Power BI, Excel |
-| Machine Learning | Scikit-learn, regression, classification, clustering, K-Means |
-| Deep Learning | TensorFlow, Keras, ANN, CNN, LSTM |
-| Time Series | ARIMA, SARIMA, Prophet, forecasting |
-| Tools | Jupyter Notebook, Google Colab, VS Code, Git, GitHub |
+## Tech Stack
+
+<div align="center">
+
+**Core Technologies**
+
+<img src="https://skillicons.dev/icons?i=python,mysql,tensorflow,sklearn,anaconda,vscode,git,github&theme=dark" alt="Python, MySQL, TensorFlow, Scikit-learn, Anaconda, VS Code, Git and GitHub icons">
+
+**Data & Analytics**
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib">
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI">
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
+
+**Methods**
+
+<img src="https://img.shields.io/badge/Machine_Learning-4F46E5?style=for-the-badge" alt="Machine Learning">
+<img src="https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge" alt="Deep Learning">
+<img src="https://img.shields.io/badge/Time_Series-0891B2?style=for-the-badge" alt="Time Series Forecasting">
+
+</div>
 
 ## Featured Projects
 | Project | Overview | Tools |
@@ -67,7 +81,12 @@ CGPA: **7.67 / 10**
 <img src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
 
 ### Contribution Snake
-<img src="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake.svg">
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 </div>
 
 ---
