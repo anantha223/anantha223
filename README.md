@@ -4,7 +4,7 @@
 
 # Anantha Reddy Gorla
 
-### Aspiring Data Scientist | Python | Machine Learning | Data Analytics
+### Junior Data Scientist | Python | Machine Learning | Data Analytics
 
 I enjoy working with data, building machine learning projects, and turning analytical results into clear insights.
 
