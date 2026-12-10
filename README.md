@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,45:4f46e5,100:0891b2&height=190&section=header&text=Anantha%20Reddy%20Gorla&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Anantha Reddy Gorla profile banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;Exploring+AI+and+Data+Analytics" alt="Animated profile headline">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Junior+Data+Scientist" alt="Animated profile headline">
 
 ### Aspiring Data Scientist | Python | SQL | Machine Learning
 
