@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:0891b2&height=180&section=header&text=Anantha%20Reddy%20Gorla&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Animated profile banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&lines=Junior+Data+Scientist;Python+%7C+Machine+Learning;Data+Analysis+%7C+Predictive+Modeling" alt="Animated typing headline">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&lines=Junior+Data+Scientist" alt="Animated typing headline">
 
 ### Junior Data Scientist | Python | Machine Learning | Data Analytics
 
