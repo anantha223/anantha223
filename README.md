@@ -63,7 +63,31 @@ I enjoy working with data, building machine learning projects, and turning analy
 - [Flower and Tumor Classification](https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors)
 - [Regression: Car Mileage and Diamond Price](https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price)
 - [Customer Clustering for Business Strategy](https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy)
-- [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects)
+### 1. A/B Testing and Causal Inference Tool
+
+Built an experiment-analysis tool with statistical testing and causal inference methods. The project runs on simulated datasets, where the underlying treatment effects are known.
+
+**Tech:** Python, FastAPI, React, Statsmodels, SciPy, Scikit-learn
+
+[View Project Repository](https://github.com/anantha223/data-science-internship-projects/tree/main/DS-04-ab-testing)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/anantha223/data-science-internship-projects/main/DS-04-ab-testing/screenshots/chisquare.png" width="30%" alt="A/B testing chi-square analysis">
+  <img src="https://raw.githubusercontent.com/anantha223/data-science-internship-projects/main/DS-04-ab-testing/screenshots/psm.png" width="30%" alt="Propensity score matching analysis">
+  <img src="https://raw.githubusercontent.com/anantha223/data-science-internship-projects/main/DS-04-ab-testing/screenshots/synthetic_control.png" width="30%" alt="Synthetic control analysis">
+</p>
+
+### 2. Social Media Intelligence Pipeline
+
+Developed a partial prototype for analysing social-media content, exploring topic trends, ranking interactions, detecting activity spikes, and classifying misinformation. Some integrations are still untested or not implemented.
+
+**Tech:** Python, Pandas, NetworkX, Scikit-learn, NLP
+
+[View Project Repository](https://github.com/anantha223/data-science-internship-projects/tree/main/DS-03-social-intelligence)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/anantha223/data-science-internship-projects/main/DS-03-social-intelligence/results/topic_trend.png" width="70%" alt="Social media topic trend visualization">
+</p>
 
 ## Education
 
