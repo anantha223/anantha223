@@ -83,14 +83,18 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 - Studied portfolio management fundamentals and real-market prediction concepts, gaining an introductory understanding of how analytical insights can inform financial decision-making.
 - Built familiarity with the stages of a time-series workflow, including understanding the dataset, exploring patterns, and interpreting model-oriented results.
 
-## 🌌 Project Universe
+<div align="center">
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/project-universe.svg" width="100%" alt="PROJECT UNIVERSE section header">
+</div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=908718158558298428cdb03127e2f492eab902c9" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
   <p><i>14 projects • Machine Learning • Forecasting • Customer Analytics • AI</i></p>
 </div>
 
-## 🚀 All Projects
+<div align="center">
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/all-projects.svg" width="100%" alt="ALL PROJECTS section header">
+</div>
 
 <div align="center">
 
@@ -186,13 +190,17 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 <sub>Choose any project illustration to open its GitHub repository.</sub>
 </div>
 
-## 🎓 Education
+<div align="center">
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/education.svg" width="100%" alt="EDUCATION section header">
+</div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/education-animation.svg" width="100%" alt="3D animated education illustration with graduation cap and academic details">
 </div>
 
-## 📊 GitHub Activity
+<div align="center">
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/github-activity.svg" width="100%" alt="GITHUB ACTIVITY section header">
+</div>
 
 <div align="center">
   <a href="https://github.com/anantha223">
