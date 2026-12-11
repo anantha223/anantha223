@@ -96,7 +96,7 @@ Explore all my project repositories below. The showcase above cycles through eac
 ## Education
 **B.Tech — Electrical and Electronics Engineering**  
 Vignan's Lara Institute of Technology and Science  
-CGPA: **7.67 / 10**
+CGPA: **7.58 / 10**
 
 ## GitHub Activity
 <div align="center">
