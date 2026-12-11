@@ -25,7 +25,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 <div align="center">
 <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/about.svg" width="100%" alt="ABOUT ME section header">
 </div>
-- 🎓 B.Tech in **Electrical and Electronics Engineering** from Vignan's Lara Institute of Technology and Science.
+- 🎓 B.Tech in Electrical and Electronics Engineering from Vignan's Lara Institute of Technology and Science.
 
 - 📊 Completed Data Science training at **Dataminds Institute**.
 
