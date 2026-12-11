@@ -11,11 +11,11 @@
 
 I am an aspiring Data Scientist with hands-on project experience in data analysis, machine learning, customer analytics, and time-series forecasting. I use Python and SQL to explore datasets, build predictive models, evaluate results, and communicate insights through clear visualisations. I am actively developing my skills through practical projects and looking for an entry-level opportunity to contribute and grow.
 
-<p>
-<a href="https://linkedin.com/in/anantha23"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:ananthareddy725@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://github.com/anantha223"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://portfolio-indol-beta-91.vercel.app"><img src="https://img.shields.io/badge/Portfolio-View-6D5DFB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio repository"></a>
+<p align="center">
+<a href="https://linkedin.com/in/anantha23"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:ananthareddy725@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/anantha223"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://portfolio-indol-beta-91.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6D5DFB?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
 <img src="https://komarev.com/ghpvc/?username=anantha223&label=PROFILE%20VIEWS&color=4f46e5&style=for-the-badge" alt="Profile views">
 </div>
