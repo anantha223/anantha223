@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="t d"><style>@keyframes premiumFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.008)}}@keyframes premiumGlow{0%,100%{filter:drop-shadow(0 2px 4px rgba(80,120,255,.12))}50%{filter:drop-shadow(0 5px 10px rgba(150,90,255,.28))}}svg{transform-origin:50% 50%;animation:premiumFloat 5.5s ease-in-out infinite,premiumGlow 4.5s ease-in-out infinite}@media(prefers-reduced-motion:reduce){svg{animation:none}}</style>
 <title id="t">Data Science Internship Projects</title><desc id="d">Lab flask, dataset grid and analysis spark</desc>
 <defs>
  <linearGradient id="gemini" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ecbff"/><stop offset=".24" stop-color="#f5a6c8"/><stop offset=".5" stop-color="#ffe08a"/><stop offset=".76" stop-color="#9be7c4"/><stop offset="1" stop-color="#8ecbff"/></linearGradient>
