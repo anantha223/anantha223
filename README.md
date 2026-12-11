@@ -56,20 +56,22 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 ## Featured Projects
 
-A selection of projects that demonstrate my work across predictive modelling, classification, deep learning, and forecasting.
+These six projects match the repositories pinned on my GitHub profile and highlight my work in deep learning, clustering, time-series forecasting, and applied data science.
 
 | Project | What it demonstrates |
 |---|---|
-| [Customer Churn Prediction using ANN](https://github.com/anantha223/Customer-Churn-Prediction-using-ANN) | Neural-network classification and model evaluation |
-| [Credit Card Fraud Detection](https://github.com/anantha223/Credit-Card-Fraud-Detection) | Imbalanced classification and fraud detection |
-| [Retail Demand Forecasting](https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML) | Retail data analysis and demand forecasting |
-| [Titanic Survival Prediction](https://github.com/anantha223/Titanic-Survival-Prediction) | End-to-end classification workflow and model comparison |
+| [Dog vs Cat Image Classification](https://github.com/anantha223/-Dog-vs-Cat-Image-Classification-using-Deep-Learning) | CNN-based image classification workflow |
+| [Customer Segmentation using K-Means](https://github.com/anantha223/Customer-Segmentation-using-K-Means) | Customer grouping and unsupervised learning |
+| [Stock Price Forecasting using ARIMA/SARIMA](https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA) | Statistical time-series forecasting and baseline comparison |
+| [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Practical data science tasks, including A/B testing exercises |
+| [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Churn prediction case study using synthetic data |
+| [Retail Demand Forecasting](https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML) | Retail sales analysis and demand forecasting |
 
 ## Animated Project Showcase
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=dfacb6305a98f4028a9fd26f8d882e1aeced05b5" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
-  <p><i>14 Data Science projects • Machine Learning • Machine Learning • Forecasting • AI</i></p>
+  <p><i>14 Data Science projects • Machine Learning • Forecasting • Customer Analytics • AI</i></p>
 </div>
 
 ## All Projects
