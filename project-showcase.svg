@@ -1,37 +1,113 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
-<title id="title">Anantha Reddy Gorla — animated project showcase</title>
-<desc id="desc">Premium animated showcase cycling through fourteen data science and machine learning projects, with the four requested featured projects first.</desc>
+<title id="title">Anantha — 14 animated data science projects</title>
+<desc id="desc">Fourteen project slides, advancing every three seconds in a continuous loop.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d20"/><stop offset=".52" stop-color="#25205d"/><stop offset="1" stop-color="#063b59"/></linearGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d20"/><stop offset=".55" stop-color="#25205d"/><stop offset="1" stop-color="#063b59"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <style>
- .slide{opacity:0;animation:show 42s linear infinite}
- @keyframes show{0%,7.1427%{opacity:1}7.143%,100%{opacity:0}}
- .k{font:600 14px Arial,sans-serif;letter-spacing:3px;fill:#67e8f9}
- .h{font:700 29px Arial,sans-serif;fill:#fff}
- .d{font:18px Arial,sans-serif;fill:#dbeafe}
- .t{font:600 14px Arial,sans-serif;fill:#c4b5fd}
- .n{font:700 15px Arial,sans-serif;fill:#fff}
- </style>
+ <style>text{font-family:Arial,sans-serif}.eyebrow{font-size:14px;font-weight:700;letter-spacing:3px;fill:#67e8f9}.heading{font-size:27px;font-weight:700;fill:#fff}.desc{font-size:18px;fill:#dbeafe}.tags{font-size:14px;font-weight:700;fill:#c4b5fd}.counter{font-size:15px;font-weight:700;fill:#fff}</style>
 </defs>
 <rect width="1000" height="360" rx="26" fill="url(#bg)"/>
-<circle cx="890" cy="48" r="170" fill="#38bdf8" opacity=".07"/><circle cx="70" cy="350" r="190" fill="#a78bfa" opacity=".08"/>
-<rect x="24" y="22" width="952" height="316" rx="20" fill="none" stroke="#a5b4fc" stroke-opacity=".32"/>
-<text x="58" y="62" class="k">ANANTHA'S PROJECT UNIVERSE</text><text x="942" y="62" text-anchor="end" class="k">14 BUILDS • ONE JOURNEY</text>
+<circle cx="890" cy="48" r="170" fill="#38bdf8" opacity=".08"/><circle cx="70" cy="350" r="190" fill="#a78bfa" opacity=".08"/>
+<rect x="24" y="22" width="952" height="316" rx="20" fill="none" stroke="#a5b4fc" stroke-opacity=".35"/>
+<text x="58" y="62" class="eyebrow">ANANTHA'S PROJECT UNIVERSE</text><text x="942" y="62" text-anchor="end" class="eyebrow">14 PROJECTS • AUTO-PLAY</text>
 <rect x="58" y="82" width="884" height="2" rx="1" fill="url(#accent)"/>
-<g class="slide" style="animation-delay:0s"><text x="60" y="126" class="k">FEATURED PROJECT 01</text><text x="60" y="188" class="h">Customer Churn Prediction using ANN</text><text x="60" y="232" class="d">Neural-network modelling and churn prediction workflow</text><text x="60" y="278" class="t">PYTHON  •  PANDAS  •  ANN  •  SCIKIT-LEARN</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">01/14</text></g>
-<g class="slide" style="animation-delay:3s"><text x="60" y="126" class="k">FEATURED PROJECT 02</text><text x="60" y="188" class="h">Customer Segmentation using K-Means</text><text x="60" y="232" class="d">Discover customer groups and behavioural patterns</text><text x="60" y="278" class="t">PYTHON  •  PANDAS  •  K-MEANS</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">02/14</text></g>
-<g class="slide" style="animation-delay:6s"><text x="60" y="126" class="k">FEATURED PROJECT 03</text><text x="60" y="188" class="h">Retail Demand Forecasting</text><text x="60" y="232" class="d">Analyse retail sales and compare demand forecasting models</text><text x="60" y="278" class="t">PYTHON  •  TIME SERIES  •  FORECASTING</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">03/14</text></g>
-<g class="slide" style="animation-delay:9s"><text x="60" y="126" class="k">FEATURED PROJECT 04</text><text x="60" y="188" class="h">Sales Forecasting using Prophet</text><text x="60" y="232" class="d">Forecast sales with time-series modelling and validation</text><text x="60" y="278" class="t">PYTHON  •  PROPHET  •  TIME SERIES</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">04/14</text></g>
-<g class="slide" style="animation-delay:12s"><text x="60" y="126" class="k">FEATURED PROJECT 05</text><text x="60" y="188" class="h">Credit Card Fraud Detection</text><text x="60" y="232" class="d">Imbalanced classification with threshold-aware evaluation</text><text x="60" y="278" class="t">PYTHON  •  SMOTE  •  CLASSIFICATION</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">05/14</text></g>
-<g class="slide" style="animation-delay:15s"><text x="60" y="126" class="k">FEATURED PROJECT 06</text><text x="60" y="188" class="h">Dog vs Cat Image Classification</text><text x="60" y="232" class="d">Image recognition with a convolutional neural network</text><text x="60" y="278" class="t">PYTHON  •  TENSORFLOW  •  KERAS  •  CNN</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">06/14</text></g>
-<g class="slide" style="animation-delay:18s"><text x="60" y="126" class="k">FEATURED PROJECT 07</text><text x="60" y="188" class="h">Titanic Survival Prediction</text><text x="60" y="232" class="d">Explore passenger data with a classification workflow</text><text x="60" y="278" class="t">PYTHON  •  PANDAS  •  CLASSIFICATION</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">07/14</text></g>
-<g class="slide" style="animation-delay:21s"><text x="60" y="126" class="k">FEATURED PROJECT 08</text><text x="60" y="188" class="h">Stock Price Forecasting using ARIMA & SARIMA</text><text x="60" y="232" class="d">Study time-series patterns and statistical forecasts</text><text x="60" y="278" class="t">PYTHON  •  STATSMODELS  •  ARIMA</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">08/14</text></g>
-<g class="slide" style="animation-delay:24s"><text x="60" y="126" class="k">FEATURED PROJECT 09</text><text x="60" y="188" class="h">Predicting Customer Buying Behavior</text><text x="60" y="232" class="d">Use customer data to explore purchasing behaviour</text><text x="60" y="278" class="t">PYTHON  •  DATA ANALYSIS  •  ML</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">09/14</text></g>
-<g class="slide" style="animation-delay:27s"><text x="60" y="126" class="k">FEATURED PROJECT 10</text><text x="60" y="188" class="h">PowerCo Churn Prediction</text><text x="60" y="232" class="d">Energy-sector churn case study using synthetic data</text><text x="60" y="278" class="t">PYTHON  •  PANDAS  •  BUSINESS ANALYSIS</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">10/14</text></g>
-<g class="slide" style="animation-delay:30s"><text x="60" y="126" class="k">FEATURED PROJECT 11</text><text x="60" y="188" class="h">Flower & Tumor Classification</text><text x="60" y="232" class="d">Classification workflows for flower and tumour datasets</text><text x="60" y="278" class="t">PYTHON  •  CLASSIFICATION  •  ML</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">11/14</text></g>
-<g class="slide" style="animation-delay:33s"><text x="60" y="126" class="k">FEATURED PROJECT 12</text><text x="60" y="188" class="h">Customer Clustering for Business Strategy</text><text x="60" y="232" class="d">Apply clustering to customer strategy problems</text><text x="60" y="278" class="t">PYTHON  •  K-MEANS  •  UNSUPERVISED ML</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">12/14</text></g>
-<g class="slide" style="animation-delay:36s"><text x="60" y="126" class="k">FEATURED PROJECT 13</text><text x="60" y="188" class="h">Car Mileage & Diamond Price Prediction</text><text x="60" y="232" class="d">Regression workflows for mileage and price prediction</text><text x="60" y="278" class="t">PYTHON  •  REGRESSION  •  SCIKIT-LEARN</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">13/14</text></g>
-<g class="slide" style="animation-delay:39s"><text x="60" y="126" class="k">FEATURED PROJECT 14</text><text x="60" y="188" class="h">Data Science Internship Projects</text><text x="60" y="232" class="d">Practical data science exercises and case studies</text><text x="60" y="278" class="t">PYTHON  •  DATA SCIENCE  •  ANALYSIS</text><rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="n">14/14</text></g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="0s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 01 / 14</text>
+ <text x="60" y="188" class="heading">Customer Churn Prediction using ANN</text>
+ <text x="60" y="232" class="desc">Neural-network modelling and churn prediction</text><text x="60" y="278" class="tags">PYTHON • PANDAS • ANN</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">01/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="3s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 02 / 14</text>
+ <text x="60" y="188" class="heading">Customer Segmentation using K-Means</text>
+ <text x="60" y="232" class="desc">Customer groups and behavioural patterns</text><text x="60" y="278" class="tags">PYTHON • PANDAS • K-MEANS</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">02/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="6s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 03 / 14</text>
+ <text x="60" y="188" class="heading">Retail Demand Forecasting</text>
+ <text x="60" y="232" class="desc">Retail sales analysis and demand prediction</text><text x="60" y="278" class="tags">PYTHON • TIME SERIES • ML</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">03/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="9s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 04 / 14</text>
+ <text x="60" y="188" class="heading">Sales Forecasting using Prophet</text>
+ <text x="60" y="232" class="desc">Time-series forecasting and model validation</text><text x="60" y="278" class="tags">PYTHON • PROPHET • FORECASTING</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">04/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="12s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 05 / 14</text>
+ <text x="60" y="188" class="heading">Credit Card Fraud Detection</text>
+ <text x="60" y="232" class="desc">Fraud detection and imbalanced classification</text><text x="60" y="278" class="tags">PYTHON • CLASSIFICATION</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">05/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="15s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 06 / 14</text>
+ <text x="60" y="188" class="heading">Dog vs Cat Image Classification</text>
+ <text x="60" y="232" class="desc">Image recognition using convolutional networks</text><text x="60" y="278" class="tags">PYTHON • TENSORFLOW • CNN</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">06/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="18s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 07 / 14</text>
+ <text x="60" y="188" class="heading">Titanic Survival Prediction</text>
+ <text x="60" y="232" class="desc">Passenger data exploration and classification</text><text x="60" y="278" class="tags">PYTHON • PANDAS • ML</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">07/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="21s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 08 / 14</text>
+ <text x="60" y="188" class="heading">Stock Price Forecasting using ARIMA/SARIMA</text>
+ <text x="60" y="232" class="desc">Statistical time-series analysis and forecasting</text><text x="60" y="278" class="tags">PYTHON • STATSMODELS • ARIMA</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">08/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="24s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 09 / 14</text>
+ <text x="60" y="188" class="heading">Predicting Customer Buying Behavior</text>
+ <text x="60" y="232" class="desc">Customer data analysis and purchase prediction</text><text x="60" y="278" class="tags">PYTHON • DATA ANALYSIS • ML</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">09/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="27s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 10 / 14</text>
+ <text x="60" y="188" class="heading">PowerCo Churn Prediction</text>
+ <text x="60" y="232" class="desc">Customer churn analysis for an energy case study</text><text x="60" y="278" class="tags">PYTHON • PANDAS • ML</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">10/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="30s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 11 / 14</text>
+ <text x="60" y="188" class="heading">Flower and Tumor Classification</text>
+ <text x="60" y="232" class="desc">Classification workflows for image datasets</text><text x="60" y="278" class="tags">PYTHON • CLASSIFICATION</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">11/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="33s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 12 / 14</text>
+ <text x="60" y="188" class="heading">Customer Clustering for Business Strategy</text>
+ <text x="60" y="232" class="desc">Unsupervised learning and customer segmentation</text><text x="60" y="278" class="tags">PYTHON • K-MEANS</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">12/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="36s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 13 / 14</text>
+ <text x="60" y="188" class="heading">Car Mileage and Diamond Price Prediction</text>
+ <text x="60" y="232" class="desc">Regression and price prediction</text><text x="60" y="278" class="tags">PYTHON • REGRESSION</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">13/14</text>
+ </g>
+<g opacity="0">
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="39s" repeatCount="indefinite"/>
+ <text x="60" y="126" class="eyebrow">PROJECT 14 / 14</text>
+ <text x="60" y="188" class="heading">Data Science Internship Projects</text>
+ <text x="60" y="232" class="desc">Practical data science exercises and case studies</text><text x="60" y="278" class="tags">PYTHON • DATA SCIENCE</text>
+ <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">14/14</text>
+ </g>
 </svg>
