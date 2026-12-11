@@ -87,28 +87,127 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 ## 🚀 All Projects
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/all-projects-gallery.svg" width="100%" alt="Animated 3D-style gallery of all fourteen Data Science projects">
-  <p><i>Hovering 3D-style project cards • 14 projects • Explore the repositories below</i></p>
+
+**CLICK ANY PROJECT CARD TO OPEN ITS REPOSITORY**
+
+<table>
+<tr>
+<td width="50%" align="center" valign="middle">
+<a href="https://github.com/anantha223/Customer-Churn-Prediction-using-ANN">
+<strong>🧠 CUSTOMER CHURN • ANN</strong><br>
+<sub>📊  ▂▅▃▇▆  Churn probability &amp; model comparison</sub><br>
+<sub>PYTHON · NEURAL NETWORK</sub>
+</a>
+</td>
+<td width="50%" align="center" valign="middle">
+<a href="https://github.com/anantha223/Customer-Segmentation-using-K-Means">
+<strong>🧩 CUSTOMER SEGMENTATION</strong><br>
+<sub>🟣 🔵 🟢  Customer clusters &amp; group patterns</sub><br>
+<sub>K-MEANS · CLUSTERING</sub>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/Credit-Card-Fraud-Detection">
+<strong>🛡️ CREDIT CARD FRAUD DETECTION</strong><br>
+<sub>💳  ✓ / !  Transaction risk classification</sub><br>
+<sub>PYTHON · CLASSIFICATION</sub>
+</a>
+</td>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/-Dog-vs-Cat-Image-Classification-using-Deep-Learning">
+<strong>🐶 DOG vs CAT CLASSIFICATION</strong><br>
+<sub>🐕 🐈  Image recognition output</sub><br>
+<sub>CNN · TENSORFLOW · KERAS</sub>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML">
+<strong>🛒 RETAIL DEMAND FORECASTING</strong><br>
+<sub>📦  ▂▃▅▆▇  Demand trend &amp; forecast</sub><br>
+<sub>RETAIL ANALYTICS · ML</sub>
+</a>
+</td>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/Sales-Forecasting-using-Prophet">
+<strong>📈 SALES FORECASTING</strong><br>
+<sub>📉  ▁▃▂▅▇  Future sales trend</sub><br>
+<sub>PROPHET · TIME SERIES</sub>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/Titanic-Survival-Prediction">
+<strong>🚢 TITANIC SURVIVAL PREDICTION</strong><br>
+<sub>👥  ✓ / ✕  Passenger survival classes</sub><br>
+<sub>PYTHON · CLASSIFICATION</sub>
+</a>
+</td>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA">
+<strong>💹 STOCK PRICE FORECASTING</strong><br>
+<sub>📊  ╱╲╱╲↗  ARIMA / SARIMA forecast</sub><br>
+<sub>STATSMODELS · TIME SERIES</sub>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/Predicting-Customer-Buying-Behavior">
+<strong>🛍️ CUSTOMER BUYING BEHAVIOUR</strong><br>
+<sub>🛒  ◉ ◉ ◉  Purchase prediction patterns</sub><br>
+<sub>CUSTOMER ANALYTICS · ML</sub>
+</a>
+</td>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/PowerCo-Churn-Prediction">
+<strong>⚡ POWERCO CHURN PREDICTION</strong><br>
+<sub>🔌  ▰ ▱ ▰  Energy customer churn insights</sub><br>
+<sub>BUSINESS CASE · ML</sub>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors">
+<strong>🌸 FLOWER &amp; TUMOR CLASSIFICATION</strong><br>
+<sub>🌼  ◉ ◉  Image / class prediction</sub><br>
+<sub>CLASSIFICATION · ML</sub>
+</a>
+</td>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy">
+<strong>🎯 CUSTOMER CLUSTERING</strong><br>
+<sub>🟠 🔵 🟣  Business-focused customer groups</sub><br>
+<sub>K-MEANS · UNSUPERVISED ML</sub>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price">
+<strong>🚗 CAR MILEAGE &amp; DIAMOND PRICE</strong><br>
+<sub>💎  x → ŷ  Regression predictions</sub><br>
+<sub>REGRESSION · SCIKIT-LEARN</sub>
+</a>
+</td>
+<td align="center" valign="middle">
+<a href="https://github.com/anantha223/data-science-internship-projects">
+<strong>🧪 DATA SCIENCE INTERNSHIP PROJECTS</strong><br>
+<sub>🔬  📊  Practical analysis &amp; experiments</sub><br>
+<sub>PYTHON · DATA SCIENCE</sub>
+</a>
+</td>
+</tr>
+</table>
+
+<sub>14 hands-on projects · Each card is a direct repository link</sub>
+
 </div>
-
-Explore all my project repositories below. The animated gallery above gives a visual overview; use these links to open the individual repositories.
-
-| # | Project | Focus |
-|---:|---|---|
-| 1 | [Customer Churn Prediction using ANN](https://github.com/anantha223/Customer-Churn-Prediction-using-ANN) | Churn prediction • ANN • model comparison |
-| 2 | [Customer Segmentation using K-Means](https://github.com/anantha223/Customer-Segmentation-using-K-Means) | Customer analytics • clustering |
-| 3 | [Credit Card Fraud Detection](https://github.com/anantha223/Credit-Card-Fraud-Detection) | Fraud detection • classification |
-| 4 | [Dog vs Cat Image Classification](https://github.com/anantha223/-Dog-vs-Cat-Image-Classification-using-Deep-Learning) | Deep learning • CNN • image classification |
-| 5 | [Retail Demand Forecasting](https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML) | Retail analytics • demand forecasting |
-| 6 | [Sales Forecasting using Prophet](https://github.com/anantha223/Sales-Forecasting-using-Prophet) | Time-series forecasting |
-| 7 | [Titanic Survival Prediction](https://github.com/anantha223/Titanic-Survival-Prediction) | Classification • data analysis |
-| 8 | [Stock Price Forecasting using ARIMA/SARIMA](https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA) | Time series • statistical forecasting |
-| 9 | [Predicting Customer Buying Behavior](https://github.com/anantha223/Predicting-Customer-Buying-Behavior) | Customer analytics • prediction |
-| 10 | [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Business case study • churn |
-| 11 | [Flower and Tumor Classification](https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors) | Classification • predictive modelling |
-| 12 | [Customer Clustering for Business Strategy](https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy) | K-Means • customer segmentation |
-| 13 | [Car Mileage and Diamond Price Prediction](https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price) | Regression • price prediction |
-| 14 | [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Data Science practice projects |
 
 ## 🎓 Education
 
