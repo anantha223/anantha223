@@ -38,7 +38,7 @@
 <text x="360" y="64" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#67e8f9">ACADEMIC BACKGROUND</text>
 <text x="360" y="112" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#fff">B.Tech · Electrical &amp;</text>
 <text x="360" y="151" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#fff">Electronics</text>
-<text x="360" y="175" font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#bfdbfe">Engineering</text>
+<text x="555" y="151" font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#bfdbfe">Engineering</text>
 <text x="360" y="198" font-family="Arial,sans-serif" font-size="15" fill="#dbeafe">Vignan's Lara Institute of Technology and Science</text>
 <rect x="360" y="207" width="238" height="54" rx="14" fill="#172554" stroke="url(#blue)" stroke-width="2"/>
 <text x="380" y="228" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#67e8f9">CGPA</text>
