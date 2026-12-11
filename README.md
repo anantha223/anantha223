@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,45:4f46e5,100:0891b2&height=190&section=header&text=Anantha%20Reddy%20Gorla&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Anantha Reddy Gorla profile banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=760&lines=Aspiring+Data+Scientist;Machine+Learning+%7C+Python+%7C+SQL;Turning+Data+into+Insights" alt="Animated profile headline">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=520&lines=Aspiring+Data+Scientist" alt="Animated profile headline">
 
 <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/profile-orb.svg" width="520" alt="Animated AI-inspired gradient orb">
 
@@ -112,9 +112,14 @@ CGPA: **7.58 / 10**
 
 ## GitHub Activity
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anantha223&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anantha223&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages">
-<img src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
+<a href="https://github.com/anantha223">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anantha223&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&card_width=420" alt="GitHub statistics">
+</a>
+<a href="https://github.com/anantha223">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anantha223&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&card_width=420" alt="Most used languages">
+</a>
+<br>
+<img width="70%" src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
 
 ### Contribution Snake
 
