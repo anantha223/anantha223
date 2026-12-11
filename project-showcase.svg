@@ -92,7 +92,7 @@
  <text x="885" y="270" text-anchor="middle" class="number">09/14</text>
 </g>
 <g class="slide" style="animation-delay:27s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 09</text>
+ <text x="60" y="132" class="kicker">FEATURED PROJECT 10</text>
  <text x="60" y="190" class="heading">PowerCo Churn Prediction</text>
  <text x="60" y="231" class="desc">Analyse customer churn in an energy-business case study.</text>
  <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  MACHINE LEARNING</text>
@@ -100,7 +100,7 @@
  <text x="885" y="270" text-anchor="middle" class="number">10/14</text>
 </g>
 <g class="slide" style="animation-delay:30s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 09</text>
+ <text x="60" y="132" class="kicker">FEATURED PROJECT 11</text>
  <text x="60" y="190" class="heading">Flower &amp; Tumor Classification</text>
  <text x="60" y="231" class="desc">Classification projects covering flower and tumour datasets.</text>
  <text x="60" y="270" class="tech">PYTHON  •  CLASSIFICATION  •  ML</text>
@@ -108,7 +108,7 @@
  <text x="885" y="270" text-anchor="middle" class="number">11/14</text>
 </g>
 <g class="slide" style="animation-delay:33s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 09</text>
+ <text x="60" y="132" class="kicker">FEATURED PROJECT 12</text>
  <text x="60" y="190" class="heading">Customer Clustering with K-Means</text>
  <text x="60" y="231" class="desc">Use clustering to identify customer segments for business strategy.</text>
  <text x="60" y="270" class="tech">PYTHON  •  K-MEANS  •  UNSUPERVISED ML</text>
@@ -116,7 +116,7 @@
  <text x="885" y="270" text-anchor="middle" class="number">12/14</text>
 </g>
 <g class="slide" style="animation-delay:36s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 09</text>
+ <text x="60" y="132" class="kicker">FEATURED PROJECT 13</text>
  <text x="60" y="190" class="heading">Car Mileage &amp; Diamond Price Prediction</text>
  <text x="60" y="231" class="desc">Explore regression methods for mileage and price prediction.</text>
  <text x="60" y="270" class="tech">PYTHON  •  REGRESSION  •  SCIKIT-LEARN</text>
@@ -124,7 +124,7 @@
  <text x="885" y="270" text-anchor="middle" class="number">13/14</text>
 </g>
 <g class="slide" style="animation-delay:39s">
- <text x="60" y="132" class="kicker">FEATURED PROJECT 09</text>
+ <text x="60" y="132" class="kicker">FEATURED PROJECT 14</text>
  <text x="60" y="190" class="heading">Data Science Internship Projects</text>
  <text x="60" y="231" class="desc">A collection of practical exercises and projects from training.</text>
  <text x="60" y="270" class="tech">PYTHON  •  DATA SCIENCE  •  ANALYSIS</text>
