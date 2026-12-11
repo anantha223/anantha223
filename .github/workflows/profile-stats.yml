@@ -1,6 +1,9 @@
 name: Generate GitHub profile statistics
 
 on:
+  push:
+    paths:
+      - '.github/workflows/profile-stats.yml'
   workflow_dispatch:
   schedule:
     - cron: "17 1 * * *"
