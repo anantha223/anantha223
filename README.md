@@ -80,7 +80,7 @@ My current focus projects are presented first, followed by the other projects in
 ## Animated Project Showcase
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=dfacb6305a98f4028a9fd26f8d882e1aeced05b5" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=62f80abba6e44a003200783dba67f2470784b540" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
   <p><i>14 projects • Machine Learning • Forecasting • Customer Analytics • AI</i></p>
 </div>
 
@@ -113,10 +113,10 @@ CGPA: **7.58 / 10**
 ## GitHub Activity
 <div align="center">
 <a href="https://github.com/anantha223">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anantha223&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&card_width=420" alt="GitHub statistics">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=anantha223&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics">
 </a>
 <a href="https://github.com/anantha223">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anantha223&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&card_width=420" alt="Most used languages">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anantha223&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used languages">
 </a>
 <br>
 <img width="70%" src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
