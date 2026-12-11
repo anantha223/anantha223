@@ -22,7 +22,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 - 🎓 B.Tech in **Electrical and Electronics Engineering** from Vignan's Lara Institute of Technology and Science.
 - 📊 Completed Data Science training at **Dataminds Institute**.
 - 🐍 Work with Python, SQL, Pandas, NumPy, and data visualisation tools.
@@ -31,7 +31,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 - 🌱 Continuously strengthening my coding, analytical thinking, and problem-solving skills through hands-on projects.
 - 🤝 Open to entry-level opportunities, collaboration, and continuous learning.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -56,7 +56,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 </div>
 
-## Experience
+## 💼 Experience
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/experience-animation.svg?v=cb085558d11192cf6a71cd2247a9533427d7b173" width="100%" alt="Animated experience timeline">
@@ -77,14 +77,14 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 - Studied portfolio management fundamentals and real-market prediction concepts, gaining an introductory understanding of how analytical insights can inform financial decision-making.
 - Built familiarity with the stages of a time-series workflow, including understanding the dataset, exploring patterns, and interpreting model-oriented results.
 
-## Project Universe
+## 🌌 Project Universe
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=908718158558298428cdb03127e2f492eab902c9" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
   <p><i>14 projects • Machine Learning • Forecasting • Customer Analytics • AI</i></p>
 </div>
 
-## All Projects
+## 🚀 All Projects
 
 Explore all my project repositories below. The showcase above cycles through each project; use these links to open the individual repositories.
 
@@ -125,7 +125,7 @@ Explore all my project repositories below. The showcase above cycles through eac
 
 </div>
 
-## GitHub Activity
+## 📊 GitHub Activity
 <div align="center">
 <a href="https://github.com/anantha223">
   <img width="48%" src="https://raw.githubusercontent.com/anantha223/anantha223/main/github-stats.svg" alt="GitHub statistics">
@@ -135,7 +135,7 @@ Explore all my project repositories below. The showcase above cycles through eac
 <br>
 <img width="70%" src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
 
-### Contribution Snake
+### 🐍 Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake-dark.svg">
