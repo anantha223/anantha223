@@ -21,7 +21,7 @@
 </defs>
 <rect x="2" y="2" width="996" height="276" rx="24" fill="url(#bg)" stroke="url(#gemini)" stroke-width="3" class="gemini-border" filter="url(#softGeminiGlow)"/>
 <circle cx="145" cy="136" r="105" fill="#22d3ee" opacity=".08"/>
-<g class="float" filter="url(#shadow)">
+<g class="float" transform="translate(-24 0)" filter="url(#shadow)">
  <path d="M88 118 L145 91 L202 118 L145 145Z" fill="url(#blue)" stroke="#bfdbfe" stroke-width="2"/>
  <path d="M105 127 V158 Q145 181 185 158 V127 L145 146Z" fill="#4338ca" stroke="#a5f3fc" stroke-width="2"/>
  <path d="M202 118 V158" stroke="#67e8f9" stroke-width="3"/>
