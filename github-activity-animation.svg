@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Animated GitHub activity dashboard</title>
+<desc id="desc">A blue, purple and cyan 3D-style dashboard with animated contribution bars, activity pulse, code window and repository nodes.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b45"/><stop offset=".52" stop-color="#312e81"/><stop offset="1" stop-color="#075985"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .pulse{animation:pulse 2.5s ease-in-out infinite}
+ .bar{transform-box:fill-box;transform-origin:bottom;animation:grow 2.8s ease-in-out infinite alternate}
+ .bar:nth-child(2n){animation-delay:-.8s}.bar:nth-child(3n){animation-delay:-1.4s}
+ .float{transform-box:fill-box;transform-origin:center;animation:float 4s ease-in-out infinite}
+ @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+ @keyframes grow{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+ </style>
+</defs>
+<rect x="2" y="2" width="996" height="326" rx="24" fill="url(#bg)" stroke="url(#accent)" stroke-width="2"/>
+<circle cx="830" cy="40" r="145" fill="#22d3ee" opacity=".06"/><circle cx="80" cy="290" r="130" fill="#a78bfa" opacity=".07"/>
+<text x="42" y="48" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#67e8f9">GITHUB ACTIVITY</text>
+<text x="42" y="83" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#fff">Code. Commit. Repeat.</text>
+<text x="42" y="109" font-family="Arial,sans-serif" font-size="13" fill="#bfdbfe">A visual snapshot of my development journey</text>
+<g class="float" filter="url(#glow)">
+ <rect x="42" y="137" width="350" height="151" rx="15" fill="#0b1740" stroke="#6366f1" stroke-width="2"/>
+ <rect x="42" y="137" width="350" height="29" rx="15" fill="#1e3a8a"/>
+ <circle cx="62" cy="151" r="4" fill="#fb7185"/><circle cx="77" cy="151" r="4" fill="#fbbf24"/><circle cx="92" cy="151" r="4" fill="#34d399"/>
+ <text x="112" y="155" font-family="Arial,sans-serif" font-size="10" fill="#bfdbfe">github — contribution activity</text>
+ <g transform="translate(65 184)">
+  <rect x="0" y="0" width="11" height="11" rx="2" fill="#164e63"/><rect x="17" y="0" width="11" height="11" rx="2" fill="#0e7490"/><rect x="34" y="0" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="51" y="0" width="11" height="11" rx="2" fill="#164e63"/><rect x="68" y="0" width="11" height="11" rx="2" fill="#6366f1"/><rect x="85" y="0" width="11" height="11" rx="2" fill="#164e63"/><rect x="102" y="0" width="11" height="11" rx="2" fill="#a78bfa"/><rect x="119" y="0" width="11" height="11" rx="2" fill="#0e7490"/><rect x="136" y="0" width="11" height="11" rx="2" fill="#164e63"/><rect x="153" y="0" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="170" y="0" width="11" height="11" rx="2" fill="#6366f1"/><rect x="187" y="0" width="11" height="11" rx="2" fill="#164e63"/><rect x="204" y="0" width="11" height="11" rx="2" fill="#0e7490"/><rect x="221" y="0" width="11" height="11" rx="2" fill="#a78bfa"/><rect x="238" y="0" width="11" height="11" rx="2" fill="#164e63"/><rect x="255" y="0" width="11" height="11" rx="2" fill="#22d3ee"/>
+  <rect x="0" y="17" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="17" y="17" width="11" height="11" rx="2" fill="#164e63"/><rect x="34" y="17" width="11" height="11" rx="2" fill="#6366f1"/><rect x="51" y="17" width="11" height="11" rx="2" fill="#0e7490"/><rect x="68" y="17" width="11" height="11" rx="2" fill="#164e63"/><rect x="85" y="17" width="11" height="11" rx="2" fill="#a78bfa"/><rect x="102" y="17" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="119" y="17" width="11" height="11" rx="2" fill="#164e63"/><rect x="136" y="17" width="11" height="11" rx="2" fill="#0e7490"/><rect x="153" y="17" width="11" height="11" rx="2" fill="#6366f1"/><rect x="170" y="17" width="11" height="11" rx="2" fill="#164e63"/><rect x="187" y="17" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="204" y="17" width="11" height="11" rx="2" fill="#a78bfa"/><rect x="221" y="17" width="11" height="11" rx="2" fill="#164e63"/><rect x="238" y="17" width="11" height="11" rx="2" fill="#0e7490"/><rect x="255" y="17" width="11" height="11" rx="2" fill="#6366f1"/>
+  <rect x="0" y="34" width="11" height="11" rx="2" fill="#164e63"/><rect x="17" y="34" width="11" height="11" rx="2" fill="#6366f1"/><rect x="34" y="34" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="51" y="34" width="11" height="11" rx="2" fill="#164e63"/><rect x="68" y="34" width="11" height="11" rx="2" fill="#0e7490"/><rect x="85" y="34" width="11" height="11" rx="2" fill="#a78bfa"/><rect x="102" y="34" width="11" height="11" rx="2" fill="#164e63"/><rect x="119" y="34" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="136" y="34" width="11" height="11" rx="2" fill="#6366f1"/><rect x="153" y="34" width="11" height="11" rx="2" fill="#164e63"/><rect x="170" y="34" width="11" height="11" rx="2" fill="#0e7490"/><rect x="187" y="34" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="204" y="34" width="11" height="11" rx="2" fill="#164e63"/><rect x="221" y="34" width="11" height="11" rx="2" fill="#a78bfa"/><rect x="238" y="34" width="11" height="11" rx="2" fill="#6366f1"/><rect x="255" y="34" width="11" height="11" rx="2" fill="#164e63"/>
+  <rect x="0" y="51" width="11" height="11" rx="2" fill="#0e7490"/><rect x="17" y="51" width="11" height="11" rx="2" fill="#164e63"/><rect x="34" y="51" width="11" height="11" rx="2" fill="#a78bfa"/><rect x="51" y="51" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="68" y="51" width="11" height="11" rx="2" fill="#164e63"/><rect x="85" y="51" width="11" height="11" rx="2" fill="#6366f1"/><rect x="102" y="51" width="11" height="11" rx="2" fill="#0e7490"/><rect x="119" y="51" width="11" height="11" rx="2" fill="#164e63"/><rect x="136" y="51" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="153" y="51" width="11" height="11" rx="2" fill="#a78bfa"/><rect x="170" y="51" width="11" height="11" rx="2" fill="#164e63"/><rect x="187" y="51" width="11" height="11" rx="2" fill="#6366f1"/><rect x="204" y="51" width="11" height="11" rx="2" fill="#0e7490"/><rect x="221" y="51" width="11" height="11" rx="2" fill="#164e63"/><rect x="238" y="51" width="11" height="11" rx="2" fill="#22d3ee"/><rect x="255" y="51" width="11" height="11" rx="2" fill="#a78bfa"/>
+ </g>
+</g>
+<g class="float" style="animation-delay:-1.2s">
+ <rect x="435" y="112" width="230" height="176" rx="18" fill="#0b1740" stroke="#818cf8" stroke-width="2"/>
+ <text x="455" y="143" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#c4b5fd">ACTIVITY PULSE</text>
+ <path d="M455 230 H645" stroke="#334155" stroke-width="1"/>
+ <g fill="url(#accent)">
+ <rect class="bar" x="465" y="190" width="13" height="40" rx="4"/><rect class="bar" x="490" y="174" width="13" height="56" rx="4"/><rect class="bar" x="515" y="199" width="13" height="31" rx="4"/><rect class="bar" x="540" y="158" width="13" height="72" rx="4"/><rect class="bar" x="565" y="181" width="13" height="49" rx="4"/><rect class="bar" x="590" y="166" width="13" height="64" rx="4"/><rect class="bar" x="615" y="145" width="13" height="85" rx="4"/>
+ </g>
+ <path d="M465 250 L490 239 L515 246 L540 220 L565 231 L590 212 L615 197 L645 184" fill="none" stroke="#67e8f9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="pulse"/>
+</g>
+<g class="float" style="animation-delay:-2s" filter="url(#glow)">
+ <rect x="710" y="83" width="245" height="205" rx="18" fill="#0b1740" stroke="#22d3ee" stroke-width="2"/>
+ <text x="735" y="116" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#67e8f9">DEVELOPER WORKFLOW</text>
+ <g font-family="monospace" font-size="15" font-weight="700">
+ <text x="738" y="153" fill="#a78bfa">01</text><text x="770" y="153" fill="#e0e7ff">git add .</text>
+ <text x="738" y="184" fill="#a78bfa">02</text><text x="770" y="184" fill="#67e8f9">git commit</text>
+ <text x="738" y="215" fill="#a78bfa">03</text><text x="770" y="215" fill="#e0e7ff">git push</text>
+ </g>
+ <path d="M738 239 H924" stroke="#6366f1" stroke-width="2" stroke-dasharray="5 7" class="pulse"/>
+ <text x="738" y="265" font-family="Arial,sans-serif" font-size="11" fill="#bfdbfe">BUILDING PROJECTS • LEARNING DAILY</text>
+</g>
+<circle cx="685" cy="60" r="4" fill="#67e8f9"/><circle cx="405" cy="300" r="4" fill="#c4b5fd"/><circle cx="965" cy="50" r="3" fill="#a78bfa"/>
+</svg>
