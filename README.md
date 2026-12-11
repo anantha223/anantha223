@@ -56,26 +56,21 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 </div>
 
-## Featured Projects
+## Experience
 
-My current focus projects are presented first, followed by the other projects in my portfolio.
+### Data Science Intern | Nexvia Technologies, Hyderabad
+**October 2026 – November 2026**
+- Gained practical exposure to core Data Science workflows through structured, project-based learning, applying analytical thinking to real-world style datasets and tasks.
+- Worked with data science concepts and technical tools to understand how data is prepared, explored, interpreted, and used to support informed decisions.
+- Strengthened familiarity with the end-to-end project process, from understanding a problem and working with data to reviewing findings and communicating outcomes.
+- **Certificate ID:** NEX-CERT-2849-2026-I5T5
 
-| Project | What it demonstrates |
-|---|---|
-| [Customer Churn Prediction using ANN](https://github.com/anantha223/Customer-Churn-Prediction-using-ANN) | Neural-network modelling and customer churn prediction |
-| [Customer Segmentation using K-Means](https://github.com/anantha223/Customer-Segmentation-using-K-Means) | Customer grouping and unsupervised learning |
-| [Retail Demand Forecasting](https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML) | Retail analytics and demand forecasting |
-| [Sales Forecasting using Prophet](https://github.com/anantha223/Sales-Forecasting-using-Prophet) | Time-series forecasting with Prophet |
-| [Credit Card Fraud Detection](https://github.com/anantha223/Credit-Card-Fraud-Detection) | Fraud detection and classification |
-| [Dog vs Cat Image Classification](https://github.com/anantha223/-Dog-vs-Cat-Image-Classification-using-Deep-Learning) | CNN-based image classification |
-| [Titanic Survival Prediction](https://github.com/anantha223/Titanic-Survival-Prediction) | Classification and exploratory analysis |
-| [Stock Price Forecasting using ARIMA/SARIMA](https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA) | Statistical time-series forecasting |
-| [Predicting Customer Buying Behavior](https://github.com/anantha223/Predicting-Customer-Buying-Behavior) | Customer analytics and prediction |
-| [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Business case study and churn analysis |
-| [Flower and Tumor Classification](https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors) | Classification workflows |
-| [Customer Clustering for Business Strategy](https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy) | K-Means and customer segmentation |
-| [Car Mileage and Diamond Price Prediction](https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price) | Regression and price prediction |
-| [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Practical data science exercises |
+### Data Science & Time Series Modelling Intern | Sector Future (Remote)
+**September 2026 – October 2026**
+- Participated in a 15-day online internship program focused on stock market analysis, statistical foundations, exploratory data analysis (EDA), and time-series modelling techniques.
+- Explored historical market data and learned how statistical analysis and time-series methods can be used to study trends, patterns, and potential future movements.
+- Studied portfolio management fundamentals and real-market prediction concepts, gaining an introductory understanding of how analytical insights can inform financial decision-making.
+- Built familiarity with the stages of a time-series workflow, including understanding the dataset, exploring patterns, and interpreting model-oriented results.
 
 ## Animated Project Showcase
 
@@ -113,10 +108,10 @@ CGPA: **7.58 / 10**
 ## GitHub Activity
 <div align="center">
 <a href="https://github.com/anantha223">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=anantha223&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics">
+  <img width="48%" src="https://raw.githubusercontent.com/anantha223/anantha223/main/github-stats.svg" alt="GitHub statistics">
 </a>
 <a href="https://github.com/anantha223">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anantha223&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used languages">
+  <img width="48%" src="https://raw.githubusercontent.com/anantha223/anantha223/main/most-used-languages.svg" alt="Most used languages">
 </a>
 <br>
 <img width="70%" src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
