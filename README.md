@@ -58,6 +58,11 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 ## Experience
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/experience-animation.svg" width="100%" alt="Animated experience timeline">
+</div>
+
+
 ### Data Science Intern | Nexvia Technologies, Hyderabad
 **October 2026 – November 2026**
 - Gained practical exposure to core Data Science workflows through structured, project-based learning, applying analytical thinking to real-world style datasets and tasks.
@@ -73,6 +78,11 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 - Built familiarity with the stages of a time-series workflow, including understanding the dataset, exploring patterns, and interpreting model-oriented results.
 
 ## Animated Project Showcase
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/projects-universe.svg" width="100%" alt="Animated project universe">
+</div>
+
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=6c49b0c54d609d609755fee9952f78ae6bb9362a" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
