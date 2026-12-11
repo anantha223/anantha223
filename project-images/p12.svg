@@ -1,17 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="t d">
 <title id="t">Customer Clustering for Business Strategy</title><desc id="d">Orbiting customer clusters around a strategy hub</desc>
 <defs>
+ <linearGradient id="gemini" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ecbff"/><stop offset=".24" stop-color="#f5a6c8"/><stop offset=".5" stop-color="#ffe08a"/><stop offset=".76" stop-color="#9be7c4"/><stop offset="1" stop-color="#8ecbff"/></linearGradient>
+ <filter id="softGeminiGlow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b45"/><stop offset=".55" stop-color="#312e81"/><stop offset="1" stop-color="#083344"/></linearGradient>
  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <style>
+ .gemini-border{animation:geminiPulse 5s ease-in-out infinite}
+ @keyframes geminiPulse{0%,100%{opacity:.82}50%{opacity:1}}
  .float{transform-box:fill-box;transform-origin:center;animation:levitate 4s ease-in-out infinite}
  .spin{transform-box:fill-box;transform-origin:center;animation:spin 12s linear infinite}
  @keyframes levitate{0%,100%{transform:translateY(0) rotateX(0deg)}50%{transform:translateY(-7px) rotateX(8deg)}}
  @keyframes spin{to{transform:rotate(360deg)}}
  </style>
 </defs>
-<rect x="2" y="2" width="896" height="186" rx="22" fill="url(#bg)" stroke="url(#g)" stroke-width="2"/>
+<rect x="2" y="2" width="896" height="186" rx="22" fill="url(#bg)" stroke="url(#gemini)" stroke-width="3" class="gemini-border" filter="url(#softGeminiGlow)"/>
 <circle cx="115" cy="94" r="68" fill="#22d3ee" opacity=".08"/><circle cx="115" cy="94" r="52" fill="none" stroke="#a5f3fc" stroke-opacity=".3" stroke-dasharray="4 8"/>
 <g class="float" filter="url(#glow)">
  <rect x="55" y="34" width="120" height="120" rx="22" fill="#172554" stroke="url(#g)" stroke-width="3"/>
