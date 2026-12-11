@@ -2,10 +2,14 @@
 <title id="title">Animated GitHub activity dashboard</title>
 <desc id="desc">A blue, purple and cyan 3D-style dashboard with animated contribution bars, activity pulse, code window and repository nodes.</desc>
 <defs>
+ <linearGradient id="gemini" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ecbff"/><stop offset=".24" stop-color="#f5a6c8"/><stop offset=".5" stop-color="#ffe08a"/><stop offset=".76" stop-color="#9be7c4"/><stop offset="1" stop-color="#8ecbff"/></linearGradient>
+ <filter id="softGeminiGlow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b45"/><stop offset=".52" stop-color="#312e81"/><stop offset="1" stop-color="#075985"/></linearGradient>
  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <style>
+ .gemini-border{animation:geminiPulse 5s ease-in-out infinite}
+ @keyframes geminiPulse{0%,100%{opacity:.82}50%{opacity:1}}
  .pulse{animation:pulse 2.5s ease-in-out infinite}
  .bar{transform-box:fill-box;transform-origin:bottom;animation:grow 2.8s ease-in-out infinite alternate}
  .bar:nth-child(2n){animation-delay:-.8s}.bar:nth-child(3n){animation-delay:-1.4s}
@@ -15,7 +19,7 @@
  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
  </style>
 </defs>
-<rect x="2" y="2" width="996" height="326" rx="24" fill="url(#bg)" stroke="url(#accent)" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="326" rx="24" fill="url(#bg)" stroke="url(#gemini)" stroke-width="3" class="gemini-border" filter="url(#softGeminiGlow)"/>
 <circle cx="830" cy="40" r="145" fill="#22d3ee" opacity=".06"/><circle cx="80" cy="290" r="130" fill="#a78bfa" opacity=".07"/>
 <text x="42" y="48" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#67e8f9">GITHUB ACTIVITY</text>
 <text x="42" y="83" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#fff">Code. Commit. Repeat.</text>
