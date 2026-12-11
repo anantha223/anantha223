@@ -8,120 +8,115 @@
  .slide{opacity:0;animation:show 42s linear infinite}
  @keyframes show{0%,6.8%{opacity:1}7.142857%,100%{opacity:0}}
  .kicker{font:600 15px Arial,sans-serif;letter-spacing:3px;fill:#67e8f9}
- .heading{font:700 34px Arial,sans-serif;fill:#fff}
- .desc{font:18px Arial,sans-serif;fill:#dbeafe}
- .tech{font:600 15px Arial,sans-serif;fill:#c4b5fd}
- .skill{opacity:0;animation:skillShow 30s ease-in-out infinite}
- .skill-label{font:700 25px Arial,sans-serif;letter-spacing:1.5px;fill:#fff;filter:drop-shadow(0 0 8px #22d3ee)}
- .s1{animation-delay:0s}.s2{animation-delay:2s}.s3{animation-delay:4s}.s4{animation-delay:6s}.s5{animation-delay:8s}
- .s6{animation-delay:10s}.s7{animation-delay:12s}.s8{animation-delay:14s}.s9{animation-delay:16s}.s10{animation-delay:18s}
- .s11{animation-delay:20s}.s12{animation-delay:22s}.s13{animation-delay:24s}.s14{animation-delay:26s}.s15{animation-delay:28s}
- @keyframes skillShow{0%,5.5%{opacity:0;transform:translateY(12px)}7%,12.5%{opacity:1;transform:translateY(0)}14%,100%{opacity:0;transform:translateY(-12px)}}
+ .heading{font:700 27px Arial,sans-serif;fill:#fff}
+ .desc{font:15px Arial,sans-serif;fill:#dbeafe}
+ .tech{font:600 12px Arial,sans-serif;fill:#c4b5fd}
+ .skill-icon{opacity:0;transform-origin:205px 180px;animation:iconShow 24s ease-in-out infinite}
+ .i1{animation-delay:0s}.i2{animation-delay:2s}.i3{animation-delay:4s}.i4{animation-delay:6s}
+ .i5{animation-delay:8s}.i6{animation-delay:10s}.i7{animation-delay:12s}.i8{animation-delay:14s}
+ .i9{animation-delay:16s}.i10{animation-delay:18s}.i11{animation-delay:20s}.i12{animation-delay:22s}
+ @keyframes iconShow{0%,3%{opacity:0;transform:translateY(9px) scale(.65)}5%,10%{opacity:1;transform:translateY(0) scale(1)}12%,100%{opacity:0;transform:translateY(-9px) scale(.7)}}7%,12.5%{opacity:1;transform:translateY(0)}14%,100%{opacity:0;transform:translateY(-12px)}}
  </style>
 </defs>
 <rect width="1000" height="410" rx="24" fill="url(#bg)"/>
 <circle cx="900" cy="40" r="150" fill="#38bdf8" opacity=".18"/><circle cx="70" cy="300" r="180" fill="#e879f9" opacity=".14"/>
 <rect x="28" y="26" width="944" height="358" rx="18" fill="none" stroke="#c4b5fd" stroke-opacity=".65"/>
 <text x="58" y="65" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.5" fill="#a5f3fc">ANANTHA'S PROJECT UNIVERSE</text>
-<rect x="58" y="86" width="884" height="2" rx="1" fill="url(#accent)"/>
+<rect x="58" y="86" width="884" height="2" rx="1" fill="url(#accent)"/><path d="M315 125 V295" stroke="#a5b4fc" stroke-opacity=".35" stroke-dasharray="4 7"/>
 <g class="slide" style="animation-delay:0s">
- <text x="60" y="132" class="kicker">PROJECT 01 / 14</text>
- <text x="60" y="190" class="heading">Customer Churn Prediction using ANN</text>
- <text x="60" y="231" class="desc">Predict customer churn with neural-network and model-comparison workflows.</text>
- <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  ANN  •  SCIKIT-LEARN</text>
+ <text x="430" y="132" class="kicker">PROJECT 01 / 14</text>
+ <text x="430" y="190" class="heading">Customer Churn Prediction using ANN</text>
+ <text x="430" y="231" class="desc">Predict customer churn with neural-network and model-comparison workflows.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  PANDAS  •  ANN  •  SCIKIT-LEARN</text>
  </g>
 <g class="slide" style="animation-delay:3s">
- <text x="60" y="132" class="kicker">PROJECT 02 / 14</text>
- <text x="60" y="190" class="heading">Customer Segmentation using K-Means</text>
- <text x="60" y="231" class="desc">Explore customer groups and behavioural patterns with clustering.</text>
- <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  K-MEANS</text>
+ <text x="430" y="132" class="kicker">PROJECT 02 / 14</text>
+ <text x="430" y="190" class="heading">Customer Segmentation using K-Means</text>
+ <text x="430" y="231" class="desc">Explore customer groups and behavioural patterns with clustering.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  PANDAS  •  K-MEANS</text>
  </g>
 <g class="slide" style="animation-delay:6s">
- <text x="60" y="132" class="kicker">PROJECT 03 / 14</text>
- <text x="60" y="190" class="heading">Retail Demand Forecasting</text>
- <text x="60" y="231" class="desc">Analyse historical retail sales and build demand forecasts.</text>
- <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  MACHINE LEARNING</text>
+ <text x="430" y="132" class="kicker">PROJECT 03 / 14</text>
+ <text x="430" y="190" class="heading">Retail Demand Forecasting</text>
+ <text x="430" y="231" class="desc">Analyse historical retail sales and build demand forecasts.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  PANDAS  •  MACHINE LEARNING</text>
  </g>
 <g class="slide" style="animation-delay:9s">
- <text x="60" y="132" class="kicker">PROJECT 04 / 14</text>
- <text x="60" y="190" class="heading">Sales Forecasting using Prophet</text>
- <text x="60" y="231" class="desc">Apply time-series methods to forecast future sales.</text>
- <text x="60" y="270" class="tech">PYTHON  •  PROPHET  •  TIME SERIES</text>
+ <text x="430" y="132" class="kicker">PROJECT 04 / 14</text>
+ <text x="430" y="190" class="heading">Sales Forecasting using Prophet</text>
+ <text x="430" y="231" class="desc">Apply time-series methods to forecast future sales.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  PROPHET  •  TIME SERIES</text>
  </g>
 <g class="slide" style="animation-delay:12s">
- <text x="60" y="132" class="kicker">PROJECT 05 / 14</text>
- <text x="60" y="190" class="heading">Credit Card Fraud Detection</text>
- <text x="60" y="231" class="desc">Explore transaction patterns and classification approaches for fraud detection.</text>
- <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  CLASSIFICATION</text>
+ <text x="430" y="132" class="kicker">PROJECT 05 / 14</text>
+ <text x="430" y="190" class="heading">Credit Card Fraud Detection</text>
+ <text x="430" y="231" class="desc">Explore transaction patterns and classification approaches for fraud detection.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  PANDAS  •  CLASSIFICATION</text>
  </g>
 <g class="slide" style="animation-delay:15s">
- <text x="60" y="132" class="kicker">PROJECT 06 / 14</text>
- <text x="60" y="190" class="heading">Dog vs Cat Image Classification</text>
- <text x="60" y="231" class="desc">Classify animal images with a convolutional neural network.</text>
- <text x="60" y="270" class="tech">PYTHON  •  TENSORFLOW  •  KERAS  •  CNN</text>
+ <text x="430" y="132" class="kicker">PROJECT 06 / 14</text>
+ <text x="430" y="190" class="heading">Dog vs Cat Image Classification</text>
+ <text x="430" y="231" class="desc">Classify animal images with a convolutional neural network.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  TENSORFLOW  •  KERAS  •  CNN</text>
  </g>
 <g class="slide" style="animation-delay:18s">
- <text x="60" y="132" class="kicker">PROJECT 07 / 14</text>
- <text x="60" y="190" class="heading">Titanic Survival Prediction</text>
- <text x="60" y="231" class="desc">Build a classification workflow to predict passenger survival.</text>
- <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  CLASSIFICATION</text>
+ <text x="430" y="132" class="kicker">PROJECT 07 / 14</text>
+ <text x="430" y="190" class="heading">Titanic Survival Prediction</text>
+ <text x="430" y="231" class="desc">Build a classification workflow to predict passenger survival.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  PANDAS  •  CLASSIFICATION</text>
  </g>
 <g class="slide" style="animation-delay:21s">
- <text x="60" y="132" class="kicker">PROJECT 08 / 14</text>
- <text x="60" y="190" class="heading">Stock Price Forecasting using ARIMA &amp; SARIMA</text>
- <text x="60" y="231" class="desc">Study time-series patterns and forecast stock prices.</text>
- <text x="60" y="270" class="tech">PYTHON  •  STATSMODELS  •  ARIMA</text>
+ <text x="430" y="132" class="kicker">PROJECT 08 / 14</text>
+ <text x="430" y="190" class="heading">Stock Price Forecasting using ARIMA &amp; SARIMA</text>
+ <text x="430" y="231" class="desc">Study time-series patterns and forecast stock prices.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  STATSMODELS  •  ARIMA</text>
  </g>
 <g class="slide" style="animation-delay:24s">
- <text x="60" y="132" class="kicker">PROJECT 09 / 14</text>
- <text x="60" y="190" class="heading">Predicting Customer Buying Behavior</text>
- <text x="60" y="231" class="desc">Explore customer data to predict purchasing behaviour.</text>
- <text x="60" y="270" class="tech">PYTHON  •  DATA ANALYSIS  •  ML</text>
+ <text x="430" y="132" class="kicker">PROJECT 09 / 14</text>
+ <text x="430" y="190" class="heading">Predicting Customer Buying Behavior</text>
+ <text x="430" y="231" class="desc">Explore customer data to predict purchasing behaviour.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  DATA ANALYSIS  •  ML</text>
  </g>
 <g class="slide" style="animation-delay:27s">
- <text x="60" y="132" class="kicker">PROJECT 10 / 14</text>
- <text x="60" y="190" class="heading">PowerCo Churn Prediction</text>
- <text x="60" y="231" class="desc">Analyse customer churn in an energy-business case study.</text>
- <text x="60" y="270" class="tech">PYTHON  •  PANDAS  •  MACHINE LEARNING</text>
+ <text x="430" y="132" class="kicker">PROJECT 10 / 14</text>
+ <text x="430" y="190" class="heading">PowerCo Churn Prediction</text>
+ <text x="430" y="231" class="desc">Analyse customer churn in an energy-business case study.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  PANDAS  •  MACHINE LEARNING</text>
  </g>
 <g class="slide" style="animation-delay:30s">
- <text x="60" y="132" class="kicker">PROJECT 11 / 14</text>
- <text x="60" y="190" class="heading">Flower &amp; Tumor Classification</text>
- <text x="60" y="231" class="desc">Classification projects covering flower and tumour datasets.</text>
- <text x="60" y="270" class="tech">PYTHON  •  CLASSIFICATION  •  ML</text>
+ <text x="430" y="132" class="kicker">PROJECT 11 / 14</text>
+ <text x="430" y="190" class="heading">Flower &amp; Tumor Classification</text>
+ <text x="430" y="231" class="desc">Classification projects covering flower and tumour datasets.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  CLASSIFICATION  •  ML</text>
  </g>
 <g class="slide" style="animation-delay:33s">
- <text x="60" y="132" class="kicker">PROJECT 12 / 14</text>
- <text x="60" y="190" class="heading">Customer Clustering with K-Means</text>
- <text x="60" y="231" class="desc">Use clustering to identify customer segments for business strategy.</text>
- <text x="60" y="270" class="tech">PYTHON  •  K-MEANS  •  UNSUPERVISED ML</text>
+ <text x="430" y="132" class="kicker">PROJECT 12 / 14</text>
+ <text x="430" y="190" class="heading">Customer Clustering with K-Means</text>
+ <text x="430" y="231" class="desc">Use clustering to identify customer segments for business strategy.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  K-MEANS  •  UNSUPERVISED ML</text>
  </g>
 <g class="slide" style="animation-delay:36s">
- <text x="60" y="132" class="kicker">PROJECT 13 / 14</text>
- <text x="60" y="190" class="heading">Car Mileage &amp; Diamond Price Prediction</text>
- <text x="60" y="231" class="desc">Explore regression methods for mileage and price prediction.</text>
- <text x="60" y="270" class="tech">PYTHON  •  REGRESSION  •  SCIKIT-LEARN</text>
+ <text x="430" y="132" class="kicker">PROJECT 13 / 14</text>
+ <text x="430" y="190" class="heading">Car Mileage &amp; Diamond Price Prediction</text>
+ <text x="430" y="231" class="desc">Explore regression methods for mileage and price prediction.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  REGRESSION  •  SCIKIT-LEARN</text>
  </g>
 <g class="slide" style="animation-delay:39s">
- <text x="60" y="132" class="kicker">PROJECT 14 / 14</text>
- <text x="60" y="190" class="heading">Data Science Internship Projects</text>
- <text x="60" y="231" class="desc">A collection of practical exercises and projects from training.</text>
- <text x="60" y="270" class="tech">PYTHON  •  DATA SCIENCE  •  ANALYSIS</text>
+ <text x="430" y="132" class="kicker">PROJECT 14 / 14</text>
+ <text x="430" y="190" class="heading">Data Science Internship Projects</text>
+ <text x="430" y="231" class="desc">A collection of practical exercises and projects from training.</text>
+ <text x="430" y="270" class="tech">PYTHON  •  DATA SCIENCE  •  ANALYSIS</text>
  </g>
-<g class="skill s1"><text x="790" y="205" text-anchor="middle" class="skill-label">PYTHON</text></g>
-<g class="skill s2"><text x="790" y="205" text-anchor="middle" class="skill-label">SQL</text></g>
-<g class="skill s3"><text x="790" y="205" text-anchor="middle" class="skill-label">PANDAS</text></g>
-<g class="skill s4"><text x="790" y="205" text-anchor="middle" class="skill-label">NUMPY</text></g>
-<g class="skill s5"><text x="790" y="205" text-anchor="middle" class="skill-label">MATPLOTLIB</text></g>
-<g class="skill s6"><text x="790" y="205" text-anchor="middle" class="skill-label">SEABORN</text></g>
-<g class="skill s7"><text x="790" y="205" text-anchor="middle" class="skill-label">SCIKIT-LEARN</text></g>
-<g class="skill s8"><text x="790" y="205" text-anchor="middle" class="skill-label">TENSORFLOW</text></g>
-<g class="skill s9"><text x="790" y="205" text-anchor="middle" class="skill-label">KERAS</text></g>
-<g class="skill s10"><text x="790" y="205" text-anchor="middle" class="skill-label">POWER BI</text></g>
-<g class="skill s11"><text x="790" y="205" text-anchor="middle" class="skill-label">EXCEL</text></g>
-<g class="skill s12"><text x="790" y="205" text-anchor="middle" class="skill-label">MACHINE LEARNING</text></g>
-<g class="skill s13"><text x="790" y="205" text-anchor="middle" class="skill-label">DEEP LEARNING</text></g>
-<g class="skill s14"><text x="790" y="205" text-anchor="middle" class="skill-label">TIME SERIES</text></g>
-<g class="skill s15"><text x="790" y="205" text-anchor="middle" class="skill-label">GIT &amp; GITHUB</text></g>
-<text x="790" y="145" text-anchor="middle" class="kicker">SKILLS IN MOTION</text>
+<g class="skill-icon i1"><circle cx="205" cy="180" r="17" fill="#0b244d" stroke="#a78bfa" stroke-width="2"/><path d="M198 173 L191 180 L198 187 M212 173 L219 180 L212 187" fill="none" stroke="#a5f3fc" stroke-width="2.5" stroke-linecap="round"/></g>
+<g class="skill-icon i2"><circle cx="205" cy="180" r="17" fill="#10275b" stroke="#67e8f9" stroke-width="2"/><ellipse cx="205" cy="174" rx="8" ry="3" fill="none" stroke="#c4b5fd" stroke-width="2"/><path d="M197 174 V185 Q205 192 213 185 V174 M197 180 Q205 187 213 180" fill="none" stroke="#c4b5fd" stroke-width="1.8"/></g>
+<g class="skill-icon i3"><circle cx="205" cy="180" r="17" fill="#0b244d" stroke="#67e8f9" stroke-width="2"/><rect x="197" y="172" width="16" height="16" rx="3" fill="none" stroke="#a5f3fc" stroke-width="2"/><path d="M200 176 H210 M200 180 H210 M200 184 H207" stroke="#a5f3fc" stroke-width="1.5"/></g>
+<g class="skill-icon i4"><circle cx="205" cy="180" r="17" fill="#10275b" stroke="#a78bfa" stroke-width="2"/><path d="M197 185 L202 176 L207 181 L213 172" fill="none" stroke="#ddd6fe" stroke-width="2.5" stroke-linecap="round"/></g>
+<g class="skill-icon i5"><circle cx="205" cy="180" r="17" fill="#0b244d" stroke="#67e8f9" stroke-width="2"/><path d="M197 187 V178 H201 V187 M203 187 V172 H207 V187 M209 187 V175 H213 V187" fill="#67e8f9"/></g>
+<g class="skill-icon i6"><circle cx="205" cy="180" r="17" fill="#10275b" stroke="#67e8f9" stroke-width="2"/><circle cx="199" cy="175" r="3" fill="#ddd6fe"/><circle cx="211" cy="175" r="3" fill="#ddd6fe"/><circle cx="205" cy="185" r="3" fill="#ddd6fe"/><path d="M201 176 L209 176 L206 182" fill="none" stroke="#ddd6fe" stroke-width="1.5"/></g>
+<g class="skill-icon i7"><circle cx="205" cy="180" r="17" fill="#0b244d" stroke="#a78bfa" stroke-width="2"/><path d="M205 169 L215 180 L205 191 L195 180Z" fill="none" stroke="#a5f3fc" stroke-width="2"/><circle cx="205" cy="180" r="3" fill="#67e8f9"/></g>
+<g class="skill-icon i8"><circle cx="205" cy="180" r="17" fill="#10275b" stroke="#67e8f9" stroke-width="2"/><path d="M205 169 C198 169 197 176 201 179 C196 184 201 190 206 188 C212 191 216 185 211 181 C216 175 211 169 205 169Z" fill="none" stroke="#c4b5fd" stroke-width="2"/><path d="M205 171 V187 M200 178 H210" stroke="#c4b5fd" stroke-width="1.4"/></g>
+<g class="skill-icon i9"><circle cx="205" cy="180" r="17" fill="#0b244d" stroke="#67e8f9" stroke-width="2"/><path d="M199 173 L205 169 L211 173 L211 183 L205 188 L199 183Z" fill="none" stroke="#a5f3fc" stroke-width="2"/><circle cx="205" cy="179" r="3" fill="#67e8f9"/></g>
+<g class="skill-icon i10"><circle cx="205" cy="180" r="17" fill="#10275b" stroke="#a78bfa" stroke-width="2"/><path d="M196 187 V179 H201 V187 M204 187 V172 H209 V187 M212 187 V176 H216 V187" fill="#c4b5fd"/></g>
+<g class="skill-icon i11"><circle cx="205" cy="180" r="17" fill="#0b244d" stroke="#67e8f9" stroke-width="2"/><path d="M197 173 H213 V187 H197Z M197 178 H213 M202 173 V187 M208 173 V187" fill="none" stroke="#a5f3fc" stroke-width="1.5"/></g>
+<g class="skill-icon i12"><circle cx="205" cy="180" r="17" fill="#10275b" stroke="#67e8f9" stroke-width="2"/><circle cx="205" cy="180" r="4" fill="#ddd6fe"/><circle cx="196" cy="174" r="2.5" fill="#a5f3fc"/><circle cx="214" cy="174" r="2.5" fill="#a5f3fc"/><circle cx="198" cy="188" r="2.5" fill="#a5f3fc"/><circle cx="212" cy="188" r="2.5" fill="#a5f3fc"/><path d="M199 176 L202 178 M211 176 L208 178 M200 186 L203 182 M210 186 L207 182" stroke="#a5f3fc" stroke-width="1.5"/></g>
 <text x="500" y="374" text-anchor="middle" class="kicker">EXPLORE  •  EXPERIENCE  •  CREATE</text></svg>
