@@ -13,98 +13,98 @@
 <text x="58" y="62" class="eyebrow">ANANTHA'S PROJECT UNIVERSE</text><text x="942" y="62" text-anchor="end" class="eyebrow">14 PROJECTS • AUTO-PLAY</text>
 <rect x="58" y="82" width="884" height="2" rx="1" fill="url(#accent)"/>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="0s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.001000;0.010000;0.070429;0.071429;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 01 / 14</text>
  <text x="60" y="188" class="heading">Customer Churn Prediction using ANN</text>
  <text x="60" y="232" class="desc">Neural-network modelling and churn prediction</text><text x="60" y="278" class="tags">PYTHON • PANDAS • ANN</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">01/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="3s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.072429;0.081429;0.141857;0.142857;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 02 / 14</text>
  <text x="60" y="188" class="heading">Customer Segmentation using K-Means</text>
  <text x="60" y="232" class="desc">Customer groups and behavioural patterns</text><text x="60" y="278" class="tags">PYTHON • PANDAS • K-MEANS</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">02/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="6s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.143857;0.152857;0.213286;0.214286;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 03 / 14</text>
  <text x="60" y="188" class="heading">Retail Demand Forecasting</text>
  <text x="60" y="232" class="desc">Retail sales analysis and demand prediction</text><text x="60" y="278" class="tags">PYTHON • TIME SERIES • ML</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">03/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="9s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.215286;0.224286;0.284714;0.285714;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 04 / 14</text>
  <text x="60" y="188" class="heading">Sales Forecasting using Prophet</text>
  <text x="60" y="232" class="desc">Time-series forecasting and model validation</text><text x="60" y="278" class="tags">PYTHON • PROPHET • FORECASTING</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">04/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="12s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.286714;0.295714;0.356143;0.357143;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 05 / 14</text>
  <text x="60" y="188" class="heading">Credit Card Fraud Detection</text>
  <text x="60" y="232" class="desc">Fraud detection and imbalanced classification</text><text x="60" y="278" class="tags">PYTHON • CLASSIFICATION</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">05/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="15s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.358143;0.367143;0.427571;0.428571;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 06 / 14</text>
  <text x="60" y="188" class="heading">Dog vs Cat Image Classification</text>
  <text x="60" y="232" class="desc">Image recognition using convolutional networks</text><text x="60" y="278" class="tags">PYTHON • TENSORFLOW • CNN</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">06/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="18s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.429571;0.438571;0.499000;0.500000;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 07 / 14</text>
  <text x="60" y="188" class="heading">Titanic Survival Prediction</text>
  <text x="60" y="232" class="desc">Passenger data exploration and classification</text><text x="60" y="278" class="tags">PYTHON • PANDAS • ML</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">07/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="21s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.501000;0.510000;0.570429;0.571429;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 08 / 14</text>
  <text x="60" y="188" class="heading">Stock Price Forecasting using ARIMA/SARIMA</text>
  <text x="60" y="232" class="desc">Statistical time-series analysis and forecasting</text><text x="60" y="278" class="tags">PYTHON • STATSMODELS • ARIMA</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">08/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="24s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.572429;0.581429;0.641857;0.642857;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 09 / 14</text>
  <text x="60" y="188" class="heading">Predicting Customer Buying Behavior</text>
  <text x="60" y="232" class="desc">Customer data analysis and purchase prediction</text><text x="60" y="278" class="tags">PYTHON • DATA ANALYSIS • ML</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">09/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="27s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.643857;0.652857;0.713286;0.714286;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 10 / 14</text>
  <text x="60" y="188" class="heading">PowerCo Churn Prediction</text>
  <text x="60" y="232" class="desc">Customer churn analysis for an energy case study</text><text x="60" y="278" class="tags">PYTHON • PANDAS • ML</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">10/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="30s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.715286;0.724286;0.784714;0.785714;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 11 / 14</text>
  <text x="60" y="188" class="heading">Flower and Tumor Classification</text>
  <text x="60" y="232" class="desc">Classification workflows for image datasets</text><text x="60" y="278" class="tags">PYTHON • CLASSIFICATION</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">11/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="33s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.786714;0.795714;0.856143;0.857143;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 12 / 14</text>
  <text x="60" y="188" class="heading">Customer Clustering for Business Strategy</text>
  <text x="60" y="232" class="desc">Unsupervised learning and customer segmentation</text><text x="60" y="278" class="tags">PYTHON • K-MEANS</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">12/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="36s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.858143;0.867143;0.927571;0.928571;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 13 / 14</text>
  <text x="60" y="188" class="heading">Car Mileage and Diamond Price Prediction</text>
  <text x="60" y="232" class="desc">Regression and price prediction</text><text x="60" y="278" class="tags">PYTHON • REGRESSION</text>
  <rect x="842" y="296" width="82" height="28" rx="14" fill="url(#accent)" filter="url(#glow)"/><text x="883" y="315" text-anchor="middle" class="counter">13/14</text>
  </g>
 <g opacity="0">
- <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.0713;0.0715;1" dur="42s" begin="39s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.929571;0.938571;0.999000;1.000000;1" dur="42s" begin="0s" repeatCount="indefinite"/>
  <text x="60" y="126" class="eyebrow">PROJECT 14 / 14</text>
  <text x="60" y="188" class="heading">Data Science Internship Projects</text>
  <text x="60" y="232" class="desc">Practical data science exercises and case studies</text><text x="60" y="278" class="tags">PYTHON • DATA SCIENCE</text>
