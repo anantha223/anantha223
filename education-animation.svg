@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc"><style>
+@keyframes premiumFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.008)}}
+@keyframes premiumGlow{0%,100%{filter:drop-shadow(0 2px 4px rgba(80,120,255,.12))}50%{filter:drop-shadow(0 5px 10px rgba(150,90,255,.28))}}
+svg{transform-origin:50% 50%;animation:premiumFloat 5.5s ease-in-out infinite,premiumGlow 4.5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){svg{animation:none}}
+</style>
 <title id="title">3D animated education profile</title>
 <desc id="desc">A floating graduation cap, diploma and glowing academic achievement badge in the existing blue, purple and cyan palette.</desc>
 <defs>
