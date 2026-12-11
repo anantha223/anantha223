@@ -183,21 +183,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 ## 🎓 Education
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/DEGREE-B.Tech-4F46E5?style=for-the-badge&labelColor=1E1B4B" alt="B.Tech degree">
-      <br><br>
-      <strong>Electrical and Electronics Engineering</strong>
-      <br>
-      Vignan's Lara Institute of Technology and Science
-      <br><br>
-      <img src="https://img.shields.io/badge/CGPA-7.58%20%2F%2010-0891B2?style=for-the-badge&labelColor=164E63" alt="CGPA 7.58 out of 10">
-    </td>
-  </tr>
-</table>
-
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/education-animation.svg" width="100%" alt="3D animated education illustration with graduation cap and academic details">
 </div>
 
 ## 📊 GitHub Activity
