@@ -187,22 +187,26 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 </div>
 
 ## 📊 GitHub Activity
+
 <div align="center">
-<a href="https://github.com/anantha223">
-  <img width="48%" src="https://raw.githubusercontent.com/anantha223/anantha223/main/github-stats.svg" alt="GitHub statistics">
-</a>
-<a href="https://github.com/anantha223">
-</a>
-<br>
-<img width="70%" src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
+  <a href="https://github.com/anantha223">
+    <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/github-activity-animation.svg" width="100%" alt="3D animated GitHub activity dashboard">
+  </a>
 
-### 🐍 Contribution Snake
+  <a href="https://github.com/anantha223">
+    <img width="48%" src="https://raw.githubusercontent.com/anantha223/anantha223/main/github-stats.svg" alt="GitHub statistics">
+  </a>
+  <a href="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight">
+    <img width="48%" src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
+  </a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake.svg">
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
+  ### 🐍 Contribution Snake
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake.svg">
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/anantha223/anantha223/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </div>
 
 ---
