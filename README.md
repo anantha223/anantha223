@@ -86,7 +86,12 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 ## 🚀 All Projects
 
-Explore all my project repositories below. The showcase above cycles through each project; use these links to open the individual repositories.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/all-projects-gallery.svg" width="100%" alt="Animated 3D-style gallery of all fourteen Data Science projects">
+  <p><i>Hovering 3D-style project cards • 14 projects • Explore the repositories below</i></p>
+</div>
+
+Explore all my project repositories below. The animated gallery above gives a visual overview; use these links to open the individual repositories.
 
 | # | Project | Focus |
 |---:|---|---|
