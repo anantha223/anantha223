@@ -44,10 +44,10 @@ svg{transform-origin:50% 50%;animation:premiumFloat 5.5s ease-in-out infinite,pr
 <text x="360" y="112" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#fff">B.Tech · Electrical &amp;</text>
 <text x="360" y="151" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#fff">Electronics</text>
 <text x="548" y="151" font-family="Arial,sans-serif" font-size="15" font-weight="600" fill="#bfdbfe">Engineering</text>
-<text x="360" y="198" font-family="Arial,sans-serif" font-size="15" fill="#dbeafe">Vignan's Lara Institute of Technology and Science</text>
-<rect x="536" y="174" width="238" height="54" rx="14" fill="#172554" stroke="url(#blue)" stroke-width="2"/>
-<text x="655" y="195" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#67e8f9">CGPA</text>
-<text x="655" y="217" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">7.58 / 10</text>
+<text x="655" y="194" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="500" fill="#dbeafe">Vignan's Lara Institute of Technology and Science</text>
+<rect x="536" y="207" width="238" height="54" rx="14" fill="#172554" stroke="url(#blue)" stroke-width="2"/>
+<text x="655" y="228" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#67e8f9">CGPA</text>
+<text x="655" y="250" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">7.58 / 10</text>
 <path d="M625 205 C690 145 755 145 815 205" fill="none" stroke="#818cf8" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 8"/>
 <g class="float" transform="translate(-38 -24)" style="animation-delay:-2s" filter="url(#shadow)">
  <path d="M805 102 L842 81 L879 102 L842 124Z" fill="url(#blue)" stroke="#bfdbfe" stroke-width="2"/>
