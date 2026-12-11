@@ -75,7 +75,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 ## Animated Project Showcase
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=0b87800b0f87a4c63b4663b176988f8457232d19" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=118cef8da6e0eb466e278a791be2cb3a23433908" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
   <p><i>14 projects • Machine Learning • Forecasting • Customer Analytics • AI</i></p>
 </div>
 
