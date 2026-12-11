@@ -3,7 +3,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,45:4f46e5,100:0891b2&height=190&section=header&text=Anantha%20Reddy%20Gorla&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Anantha Reddy Gorla profile banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist" alt="Animated profile headline">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=760&lines=Aspiring+Data+Scientist;Machine+Learning+%7C+Python+%7C+SQL;Turning+Data+into+Insights" alt="Animated profile headline">
+
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/profile-orb.svg" width="520" alt="Animated AI-inspired gradient orb">
 
 ### Data Science | Machine Learning | Python | SQL
 
@@ -56,22 +58,30 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 ## Featured Projects
 
-These six projects match the repositories pinned on my GitHub profile and highlight my work in deep learning, clustering, time-series forecasting, and applied data science.
+My current focus projects are presented first, followed by the other projects in my portfolio.
 
 | Project | What it demonstrates |
 |---|---|
-| [Dog vs Cat Image Classification](https://github.com/anantha223/-Dog-vs-Cat-Image-Classification-using-Deep-Learning) | CNN-based image classification workflow |
+| [Customer Churn Prediction using ANN](https://github.com/anantha223/Customer-Churn-Prediction-using-ANN) | Neural-network modelling and customer churn prediction |
 | [Customer Segmentation using K-Means](https://github.com/anantha223/Customer-Segmentation-using-K-Means) | Customer grouping and unsupervised learning |
-| [Stock Price Forecasting using ARIMA/SARIMA](https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA) | Statistical time-series forecasting and baseline comparison |
-| [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Practical data science tasks, including A/B testing exercises |
-| [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Churn prediction case study using synthetic data |
-| [Retail Demand Forecasting](https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML) | Retail sales analysis and demand forecasting |
+| [Retail Demand Forecasting](https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML) | Retail analytics and demand forecasting |
+| [Sales Forecasting using Prophet](https://github.com/anantha223/Sales-Forecasting-using-Prophet) | Time-series forecasting with Prophet |
+| [Credit Card Fraud Detection](https://github.com/anantha223/Credit-Card-Fraud-Detection) | Fraud detection and classification |
+| [Dog vs Cat Image Classification](https://github.com/anantha223/-Dog-vs-Cat-Image-Classification-using-Deep-Learning) | CNN-based image classification |
+| [Titanic Survival Prediction](https://github.com/anantha223/Titanic-Survival-Prediction) | Classification and exploratory analysis |
+| [Stock Price Forecasting using ARIMA/SARIMA](https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA) | Statistical time-series forecasting |
+| [Predicting Customer Buying Behavior](https://github.com/anantha223/Predicting-Customer-Buying-Behavior) | Customer analytics and prediction |
+| [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Business case study and churn analysis |
+| [Flower and Tumor Classification](https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors) | Classification workflows |
+| [Customer Clustering for Business Strategy](https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy) | K-Means and customer segmentation |
+| [Car Mileage and Diamond Price Prediction](https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price) | Regression and price prediction |
+| [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Practical data science exercises |
 
 ## Animated Project Showcase
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=dfacb6305a98f4028a9fd26f8d882e1aeced05b5" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
-  <p><i>14 Data Science projects • Machine Learning • Forecasting • Customer Analytics • AI</i></p>
+  <p><i>14 projects • Machine Learning • Forecasting • Customer Analytics • AI</i></p>
 </div>
 
 ## All Projects
