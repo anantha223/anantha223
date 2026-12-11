@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">3D animated education profile</title>
+<desc id="desc">A floating graduation cap, diploma and glowing academic achievement badge in the existing blue, purple and cyan palette.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b45"/><stop offset=".52" stop-color="#312e81"/><stop offset="1" stop-color="#075985"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".52" stop-color="#6366f1"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff6ff"/><stop offset="1" stop-color="#bfdbfe"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .float{transform-box:fill-box;transform-origin:center;animation:float 4s ease-in-out infinite}
+ .cap{transform-box:fill-box;transform-origin:center;animation:tilt 5s ease-in-out infinite}
+ .orbit{transform-box:fill-box;transform-origin:center;animation:orbit 14s linear infinite}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+ @keyframes tilt{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ </style>
+</defs>
+<rect x="2" y="2" width="996" height="276" rx="24" fill="url(#bg)" stroke="url(#blue)" stroke-width="2"/>
+<circle cx="145" cy="136" r="105" fill="#22d3ee" opacity=".08"/><circle cx="145" cy="136" r="84" fill="none" stroke="#a5f3fc" stroke-opacity=".28" stroke-dasharray="4 9"/>
+<g class="orbit"><ellipse cx="145" cy="136" rx="116" ry="48" fill="none" stroke="#a78bfa" stroke-opacity=".55" stroke-width="2" transform="rotate(-25 145 136)"/></g>
+<g class="float" filter="url(#shadow)">
+ <path d="M88 118 L145 91 L202 118 L145 145Z" fill="url(#blue)" stroke="#bfdbfe" stroke-width="2"/>
+ <path d="M105 127 V158 Q145 181 185 158 V127 L145 146Z" fill="#4338ca" stroke="#a5f3fc" stroke-width="2"/>
+ <path d="M202 118 V158" stroke="#67e8f9" stroke-width="3"/>
+ <circle cx="202" cy="162" r="5" fill="#f0abfc"/>
+ <path d="M145 146 L145 166" stroke="#c4b5fd" stroke-width="2"/>
+ <path d="M133 166 Q145 177 157 166" fill="none" stroke="#c4b5fd" stroke-width="2"/>
+</g>
+<g class="float" style="animation-delay:-1.4s" filter="url(#shadow)">
+ <path d="M232 86 L306 99 L306 199 L232 186Z" fill="url(#paper)" stroke="#93c5fd" stroke-width="2"/>
+ <path d="M245 111 L290 119 M245 125 L287 133 M245 139 L280 146" stroke="#6366f1" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+ <circle cx="271" cy="166" r="14" fill="url(#blue)" stroke="#fff" stroke-width="2"/>
+ <path d="M264 166 L269 171 L279 159" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<text x="360" y="64" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#67e8f9">ACADEMIC BACKGROUND</text>
+<text x="360" y="112" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#fff">B.Tech · Electrical &amp; Electronics</text>
+<text x="360" y="148" font-family="Arial,sans-serif" font-size="18" fill="#dbeafe">Vignan's Lara Institute of Technology and Science</text>
+<rect x="360" y="178" width="238" height="56" rx="14" fill="#172554" stroke="url(#blue)" stroke-width="2"/>
+<text x="380" y="201" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#67e8f9">CGPA</text>
+<text x="380" y="224" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">7.58 / 10</text>
+<path d="M625 205 C690 145 755 145 815 205" fill="none" stroke="#818cf8" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 8"/>
+<g class="float" style="animation-delay:-2s" filter="url(#shadow)">
+ <path d="M805 102 L842 81 L879 102 L842 124Z" fill="url(#blue)" stroke="#bfdbfe" stroke-width="2"/>
+ <path d="M817 110 V134 Q842 148 867 134 V110 L842 124Z" fill="#4338ca" stroke="#a5f3fc" stroke-width="2"/>
+ <path d="M879 102 V130" stroke="#67e8f9" stroke-width="3"/>
+ <circle cx="879" cy="134" r="4" fill="#f0abfc"/>
+</g>
+<g class="float" style="animation-delay:-.7s"><circle cx="923" cy="190" r="25" fill="#312e81" stroke="#22d3ee" stroke-width="2"/><path d="M912 190 L920 198 L935 180" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linecap="round"/></g>
+<circle cx="740" cy="75" r="4" fill="#67e8f9"/><circle cx="680" cy="230" r="3" fill="#c4b5fd"/><circle cx="950" cy="80" r="4" fill="#a78bfa"/>
+</svg>
