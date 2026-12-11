@@ -23,9 +23,6 @@ jobs:
           filename: github-stats.svg
           output_action: commit
           committer_branch: main
-  languages:
-    runs-on: ubuntu-latest
-    steps:
       - name: Generate most-used languages card
         uses: lowlighter/metrics@latest
         with:
