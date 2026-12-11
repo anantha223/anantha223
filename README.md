@@ -111,7 +111,6 @@ CGPA: **7.58 / 10**
   <img width="48%" src="https://raw.githubusercontent.com/anantha223/anantha223/main/github-stats.svg" alt="GitHub statistics">
 </a>
 <a href="https://github.com/anantha223">
-  <img width="30%" src="https://raw.githubusercontent.com/anantha223/anantha223/main/most-used-languages.svg?v=4c01695f6a3d1e69c6ce226f3ed724832a1636fe" alt="Most used languages">
 </a>
 <br>
 <img width="70%" src="https://streak-stats.demolab.com?user=anantha223&hide_border=true&theme=tokyonight" alt="GitHub contribution streak">
