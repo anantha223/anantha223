@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc"><style>
+@keyframes premiumFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.008)}}
+@keyframes premiumGlow{0%,100%{filter:drop-shadow(0 2px 4px rgba(80,120,255,.12))}50%{filter:drop-shadow(0 5px 10px rgba(150,90,255,.28))}}
+svg{transform-origin:50% 50%;animation:premiumFloat 5.5s ease-in-out infinite,premiumGlow 4.5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){svg{animation:none}}
+</style>
 <title id="title">Animated GitHub activity dashboard</title>
 <desc id="desc">A blue, purple and cyan 3D-style dashboard with animated contribution bars, activity pulse, code window and repository nodes.</desc>
 <defs>
