@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="367" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="367" class=""><style>
+@keyframes premiumFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.008)}}
+@keyframes premiumGlow{0%,100%{filter:drop-shadow(0 2px 4px rgba(80,120,255,.12))}50%{filter:drop-shadow(0 5px 10px rgba(150,90,255,.28))}}
+svg{transform-origin:50% 50%;animation:premiumFloat 5.5s ease-in-out infinite,premiumGlow 4.5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){svg{animation:none}}
+</style>
     <defs>
         <style/>
     </defs>
