@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="t d">
+<title id="t">Stock Price Forecasting using ARIMA/SARIMA</title><desc id="d">Financial chart with a glowing trend line</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b45"/><stop offset=".55" stop-color="#312e81"/><stop offset="1" stop-color="#083344"/></linearGradient>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .float{transform-box:fill-box;transform-origin:center;animation:levitate 4s ease-in-out infinite}
+ .spin{transform-box:fill-box;transform-origin:center;animation:spin 12s linear infinite}
+ @keyframes levitate{0%,100%{transform:translateY(0) rotateX(0deg)}50%{transform:translateY(-7px) rotateX(8deg)}}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ </style>
+</defs>
+<rect x="2" y="2" width="896" height="186" rx="22" fill="url(#bg)" stroke="url(#g)" stroke-width="2"/>
+<circle cx="115" cy="94" r="68" fill="#22d3ee" opacity=".08"/><circle cx="115" cy="94" r="52" fill="none" stroke="#a5f3fc" stroke-opacity=".3" stroke-dasharray="4 8"/>
+<g class="float" filter="url(#glow)">
+ <rect x="55" y="34" width="120" height="120" rx="22" fill="#172554" stroke="url(#g)" stroke-width="3"/>
+ <path d="M66 54 L84 44 L160 44 L170 56" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
+ <text x="115" y="113" text-anchor="middle" font-size="55">💹</text>
+ <path d="M80 142 L94 130 L111 139 L137 119 L155 126" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g class="spin" opacity=".8"><circle cx="115" cy="94" r="78" fill="none" stroke="#c4b5fd" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 9"/></g>
+<text x="220" y="58" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#67e8f9">PROJECT 08 / 14</text>
+<text x="220" y="99" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">Stock Price Forecasting using ARIMA/SARIMA</text>
+<text x="220" y="130" font-family="Arial,sans-serif" font-size="15" fill="#dbeafe">Financial chart with a glowing trend line</text>
+<text x="220" y="160" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#c4b5fd">ARIMA · SARIMA</text>
+<path d="M790 40 V150" stroke="#a5b4fc" stroke-opacity=".25" stroke-dasharray="4 7"/>
+<path d="M820 96 L842 96 M833 86 L843 96 L833 106" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
