@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img" aria-labelledby="t d">
+<title id="t">Animated AI-inspired gradient orb</title><desc id="d">A glowing blue, violet and cyan glass-like orb with animated orbit rings.</desc>
+<defs>
+ <radialGradient id="core" cx="35%" cy="28%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".98"/><stop offset=".16" stop-color="#a5f3fc"/><stop offset=".42" stop-color="#6366f1"/><stop offset=".72" stop-color="#7c3aed"/><stop offset="1" stop-color="#111827"/></radialGradient>
+ <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<ellipse cx="260" cy="112" rx="142" ry="54" fill="none" stroke="url(#ring)" stroke-width="2" opacity=".75" transform="rotate(-18 260 112)"><animateTransform attributeName="transform" type="rotate" from="-18 260 112" to="342 260 112" dur="18s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="260" cy="112" rx="128" ry="67" fill="none" stroke="#a5b4fc" stroke-width="1.5" opacity=".55" transform="rotate(34 260 112)"><animateTransform attributeName="transform" type="rotate" from="34 260 112" to="-326 260 112" dur="24s" repeatCount="indefinite"/></ellipse>
+<circle cx="260" cy="108" r="68" fill="#6366f1" opacity=".3" filter="url(#glow)"/>
+<circle cx="260" cy="108" r="58" fill="url(#core)" filter="url(#glow)"/>
+<path d="M224 76 Q248 48 282 67 Q300 78 294 94 Q282 81 260 83 Q239 84 224 100Z" fill="#fff" opacity=".5"/>
+<circle cx="198" cy="70" r="4" fill="#67e8f9"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="326" cy="142" r="3" fill="#e9d5ff"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="260" y="204" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">DATA • INTELLIGENCE • INNOVATION</text>
+</svg>
