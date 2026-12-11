@@ -17,8 +17,8 @@
 <rect width="1000" height="330" rx="24" fill="url(#bg)"/>
 <circle cx="900" cy="40" r="150" fill="#38bdf8" opacity=".18"/><circle cx="70" cy="300" r="180" fill="#e879f9" opacity=".14"/>
 <rect x="28" y="26" width="944" height="278" rx="18" fill="none" stroke="#c4b5fd" stroke-opacity=".65"/>
-<text x="58" y="65" class="kicker">ANANTHA'S PROJECT UNIVERSE</text>
-<text x="942" y="65" text-anchor="end" class="kicker">14 PROJECTS  •  AUTO-PLAY</text>
+<text x="58" y="65" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.5" fill="#a5f3fc">ANANTHA'S PROJECT UNIVERSE</text>
+<text x="942" y="65" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.5" fill="#a5f3fc">14 PROJECTS  •  AUTO-PLAY</text>
 <rect x="58" y="86" width="884" height="2" rx="1" fill="url(#accent)"/>
 <g class="slide" style="animation-delay:0s">
  <text x="60" y="132" class="kicker">PROJECT 01 / 14</text>
