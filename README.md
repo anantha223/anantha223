@@ -88,125 +88,96 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 <div align="center">
 
-**CLICK ANY PROJECT CARD TO OPEN ITS REPOSITORY**
+**14 PROJECTS · 14 VISUALS · ONE PROJECT PER ROW**
 
-<table>
-<tr>
-<td width="50%" align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/Customer-Churn-Prediction-using-ANN">
-<strong>🧠 CUSTOMER CHURN • ANN</strong><br>
-<sub>📊  ▂▅▃▇▆  Churn probability &amp; model comparison</sub><br>
-<sub>PYTHON · NEURAL NETWORK</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p01.svg" width="100%" alt="Customer Churn Prediction using ANN animated project illustration">
 </a>
-</td>
-<td width="50%" align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/Customer-Segmentation-using-K-Means">
-<strong>🧩 CUSTOMER SEGMENTATION</strong><br>
-<sub>🟣 🔵 🟢  Customer clusters &amp; group patterns</sub><br>
-<sub>K-MEANS · CLUSTERING</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p02.svg" width="100%" alt="Customer Segmentation using K-Means animated project illustration">
 </a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/Credit-Card-Fraud-Detection">
-<strong>🛡️ CREDIT CARD FRAUD DETECTION</strong><br>
-<sub>💳  ✓ / !  Transaction risk classification</sub><br>
-<sub>PYTHON · CLASSIFICATION</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p03.svg" width="100%" alt="Credit Card Fraud Detection animated project illustration">
 </a>
-</td>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/-Dog-vs-Cat-Image-Classification-using-Deep-Learning">
-<strong>🐶 DOG vs CAT CLASSIFICATION</strong><br>
-<sub>🐕 🐈  Image recognition output</sub><br>
-<sub>CNN · TENSORFLOW · KERAS</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p04.svg" width="100%" alt="Dog vs Cat Image Classification animated project illustration">
 </a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML">
-<strong>🛒 RETAIL DEMAND FORECASTING</strong><br>
-<sub>📦  ▂▃▅▆▇  Demand trend &amp; forecast</sub><br>
-<sub>RETAIL ANALYTICS · ML</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p05.svg" width="100%" alt="Retail Demand Forecasting animated project illustration">
 </a>
-</td>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/Sales-Forecasting-using-Prophet">
-<strong>📈 SALES FORECASTING</strong><br>
-<sub>📉  ▁▃▂▅▇  Future sales trend</sub><br>
-<sub>PROPHET · TIME SERIES</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p06.svg" width="100%" alt="Sales Forecasting using Prophet animated project illustration">
 </a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/Titanic-Survival-Prediction">
-<strong>🚢 TITANIC SURVIVAL PREDICTION</strong><br>
-<sub>👥  ✓ / ✕  Passenger survival classes</sub><br>
-<sub>PYTHON · CLASSIFICATION</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p07.svg" width="100%" alt="Titanic Survival Prediction animated project illustration">
 </a>
-</td>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA">
-<strong>💹 STOCK PRICE FORECASTING</strong><br>
-<sub>📊  ╱╲╱╲↗  ARIMA / SARIMA forecast</sub><br>
-<sub>STATSMODELS · TIME SERIES</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p08.svg" width="100%" alt="Stock Price Forecasting using ARIMA/SARIMA animated project illustration">
 </a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/Predicting-Customer-Buying-Behavior">
-<strong>🛍️ CUSTOMER BUYING BEHAVIOUR</strong><br>
-<sub>🛒  ◉ ◉ ◉  Purchase prediction patterns</sub><br>
-<sub>CUSTOMER ANALYTICS · ML</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p09.svg" width="100%" alt="Predicting Customer Buying Behavior animated project illustration">
 </a>
-</td>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/PowerCo-Churn-Prediction">
-<strong>⚡ POWERCO CHURN PREDICTION</strong><br>
-<sub>🔌  ▰ ▱ ▰  Energy customer churn insights</sub><br>
-<sub>BUSINESS CASE · ML</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p10.svg" width="100%" alt="PowerCo Churn Prediction animated project illustration">
 </a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors">
-<strong>🌸 FLOWER &amp; TUMOR CLASSIFICATION</strong><br>
-<sub>🌼  ◉ ◉  Image / class prediction</sub><br>
-<sub>CLASSIFICATION · ML</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p11.svg" width="100%" alt="Flower and Tumor Classification animated project illustration">
 </a>
-</td>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy">
-<strong>🎯 CUSTOMER CLUSTERING</strong><br>
-<sub>🟠 🔵 🟣  Business-focused customer groups</sub><br>
-<sub>K-MEANS · UNSUPERVISED ML</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p12.svg" width="100%" alt="Customer Clustering for Business Strategy animated project illustration">
 </a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price">
-<strong>🚗 CAR MILEAGE &amp; DIAMOND PRICE</strong><br>
-<sub>💎  x → ŷ  Regression predictions</sub><br>
-<sub>REGRESSION · SCIKIT-LEARN</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p13.svg" width="100%" alt="Car Mileage and Diamond Price Prediction animated project illustration">
 </a>
-</td>
-<td align="center" valign="middle">
+</div>
+
+<div align="center">
 <a href="https://github.com/anantha223/data-science-internship-projects">
-<strong>🧪 DATA SCIENCE INTERNSHIP PROJECTS</strong><br>
-<sub>🔬  📊  Practical analysis &amp; experiments</sub><br>
-<sub>PYTHON · DATA SCIENCE</sub>
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-images/p14.svg" width="100%" alt="Data Science Internship Projects animated project illustration">
 </a>
-</td>
-</tr>
-</table>
+</div>
 
-<sub>14 hands-on projects · Each card is a direct repository link</sub>
-
+<div align="center">
+<sub>Choose any project illustration to open its GitHub repository.</sub>
 </div>
 
 ## 🎓 Education
