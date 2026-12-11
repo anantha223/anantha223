@@ -201,7 +201,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/education-animation.svg?v=f4341cc238b6b7bcf699ce1eeb4bb68862974828" width="100%" alt="3D animated education illustration with graduation cap and academic details">
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/education-animation.svg?v=250d873ba2ee7a88e2d3503cd86dc953a41e0876" width="100%" alt="3D animated education illustration with graduation cap and academic details">
 </div>
 
 <div align="center">
