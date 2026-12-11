@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,45:4f46e5,100:0891b2&height=190&section=header&text=Anantha%20Reddy%20Gorla&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Anantha Reddy Gorla profile banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Junior+Data+Scientist" alt="Animated profile headline">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist" alt="Animated profile headline">
 
 ### Data Science | Machine Learning | Python | SQL
 
@@ -13,6 +13,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 <a href="https://linkedin.com/in/anantha23"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:ananthareddy725@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/anantha223"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://github.com/anantha223/my---portfolio"><img src="https://img.shields.io/badge/Portfolio-View-6D5DFB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio repository"></a>
 </p>
 <img src="https://komarev.com/ghpvc/?username=anantha223&label=PROFILE%20VIEWS&color=4f46e5&style=for-the-badge" alt="Profile views">
 </div>
@@ -53,11 +54,22 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 </div>
 
+## Featured Projects
+
+A selection of projects that demonstrate my work across predictive modelling, classification, deep learning, and forecasting.
+
+| Project | What it demonstrates |
+|---|---|
+| [Customer Churn Prediction using ANN](https://github.com/anantha223/Customer-Churn-Prediction-using-ANN) | Neural-network classification and model evaluation |
+| [Credit Card Fraud Detection](https://github.com/anantha223/Credit-Card-Fraud-Detection) | Imbalanced classification and fraud detection |
+| [Retail Demand Forecasting](https://github.com/anantha223/Retailed-Demand-Forecasting-Using-ML) | Retail data analysis and demand forecasting |
+| [Titanic Survival Prediction](https://github.com/anantha223/Titanic-Survival-Prediction) | End-to-end classification workflow and model comparison |
+
 ## Animated Project Showcase
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg" alt="Animated showcase cycling through my 15 projects" width="100%">
-  <p><i>15 repositories • Data Science • Machine Learning • Forecasting • AI</i></p>
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
+  <p><i>14 Data Science projects • Machine Learning • Machine Learning • Forecasting • AI</i></p>
 </div>
 
 ## All Projects
@@ -74,18 +86,17 @@ Explore all my project repositories below. The showcase above cycles through eac
 | 6 | [Sales Forecasting using Prophet](https://github.com/anantha223/Sales-Forecasting-using-Prophet) | Time-series forecasting |
 | 7 | [Titanic Survival Prediction](https://github.com/anantha223/Titanic-Survival-Prediction) | Classification • data analysis |
 | 8 | [Stock Price Forecasting using ARIMA/SARIMA](https://github.com/anantha223/Stock-Price-Forecasting-using-ARIMA-SARIMA) | Time series • statistical forecasting |
-| 9 | [Personal Portfolio Website](https://github.com/anantha223/my---portfolio) | Portfolio • web development |
-| 10 | [Predicting Customer Buying Behavior](https://github.com/anantha223/Predicting-Customer-Buying-Behavior) | Customer analytics • prediction |
-| 11 | [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Business case study • churn |
-| 12 | [Flower and Tumor Classification](https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors) | Classification • predictive modelling |
-| 13 | [Customer Clustering for Business Strategy](https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy) | K-Means • customer segmentation |
-| 14 | [Car Mileage and Diamond Price Prediction](https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price) | Regression • price prediction |
-| 15 | [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Data Science practice projects |
+| 9 | [Predicting Customer Buying Behavior](https://github.com/anantha223/Predicting-Customer-Buying-Behavior) | Customer analytics • prediction |
+| 10 | [PowerCo Churn Prediction](https://github.com/anantha223/PowerCo-Churn-Prediction) | Business case study • churn |
+| 11 | [Flower and Tumor Classification](https://github.com/anantha223/-Precise-Predictions-Classification-for-Flower-and-Tumors) | Classification • predictive modelling |
+| 12 | [Customer Clustering for Business Strategy](https://github.com/anantha223/-Customer-Clustering-with-KMeans-to-Boost-Business-Strategy) | K-Means • customer segmentation |
+| 13 | [Car Mileage and Diamond Price Prediction](https://github.com/anantha223/-Predictions-Regression-for-Car-Mileage-and-Diamond-Price) | Regression • price prediction |
+| 14 | [Data Science Internship Projects](https://github.com/anantha223/data-science-internship-projects) | Data Science practice projects |
 
 ## Education
 **B.Tech — Electrical and Electronics Engineering**  
 Vignan's Lara Institute of Technology and Science  
-CGPA: **7.58 / 10**
+CGPA: **7.67 / 10**
 
 ## GitHub Activity
 <div align="center">
