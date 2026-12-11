@@ -59,7 +59,7 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 ## Experience
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/experience-animation.svg" width="100%" alt="Animated experience timeline">
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/experience-animation.svg?v=cb085558d11192cf6a71cd2247a9533427d7b173" width="100%" alt="Animated experience timeline">
 </div>
 
 
@@ -77,15 +77,10 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 - Studied portfolio management fundamentals and real-market prediction concepts, gaining an introductory understanding of how analytical insights can inform financial decision-making.
 - Built familiarity with the stages of a time-series workflow, including understanding the dataset, exploring patterns, and interpreting model-oriented results.
 
-## Animated Project Showcase
+## Project Universe
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/projects-universe.svg" width="100%" alt="Animated project universe">
-</div>
-
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=6c49b0c54d609d609755fee9952f78ae6bb9362a" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
+  <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/project-showcase.svg?v=908718158558298428cdb03127e2f492eab902c9" alt="Animated showcase cycling through my 14 Data Science projects" width="100%">
   <p><i>14 projects • Machine Learning • Forecasting • Customer Analytics • AI</i></p>
 </div>
 
