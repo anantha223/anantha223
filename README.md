@@ -26,11 +26,17 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/about.svg" width="100%" alt="ABOUT ME section header">
 </div>
 - 🎓 B.Tech in **Electrical and Electronics Engineering** from Vignan's Lara Institute of Technology and Science.
+
 - 📊 Completed Data Science training at **Dataminds Institute**.
+
 - 🐍 Work with Python, SQL, Pandas, NumPy, and data visualisation tools.
+
 - 🤖 Build and explore machine learning models for classification, clustering, and forecasting.
+
 - 📈 Focus on data cleaning, exploratory analysis, model evaluation, and communicating useful insights.
+
 - 🌱 Continuously strengthening my coding, analytical thinking, and problem-solving skills through hands-on projects.
+
 - 🤝 Open to entry-level opportunities, collaboration, and continuous learning.
 
 <div align="center">
