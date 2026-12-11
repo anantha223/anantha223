@@ -1,0 +1,43 @@
+name: Generate GitHub profile statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 1 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate GitHub statistics card
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Kolkata
+          filename: github-stats.svg
+          output_action: commit
+          committer_branch: main
+  languages:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate most-used languages card
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: ""
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+          config_timezone: Asia/Kolkata
+          filename: most-used-languages.svg
+          output_action: commit
+          committer_branch: main
