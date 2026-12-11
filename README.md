@@ -22,7 +22,9 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/about.svg" width="100%" alt="ABOUT ME section header">
+</div>
 - 🎓 B.Tech in **Electrical and Electronics Engineering** from Vignan's Lara Institute of Technology and Science.
 - 📊 Completed Data Science training at **Dataminds Institute**.
 - 🐍 Work with Python, SQL, Pandas, NumPy, and data visualisation tools.
@@ -31,7 +33,9 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 - 🌱 Continuously strengthening my coding, analytical thinking, and problem-solving skills through hands-on projects.
 - 🤝 Open to entry-level opportunities, collaboration, and continuous learning.
 
-## 🛠️ Tech Stack
+<div align="center">
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/tech-stack.svg" width="100%" alt="TECH STACK section header">
+</div>
 
 <div align="center">
 
@@ -56,7 +60,9 @@ I am an aspiring Data Scientist with hands-on project experience in data analysi
 
 </div>
 
-## 💼 Experience
+<div align="center">
+<img src="https://raw.githubusercontent.com/anantha223/anantha223/main/section-headers/experience.svg" width="100%" alt="EXPERIENCE section header">
+</div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/anantha223/anantha223/main/experience-animation.svg?v=cb085558d11192cf6a71cd2247a9533427d7b173" width="100%" alt="Animated experience timeline">
