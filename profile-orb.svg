@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img" aria-labelledby="t d"><style>
+@keyframes premiumFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.008)}}
+@keyframes premiumGlow{0%,100%{filter:drop-shadow(0 2px 4px rgba(80,120,255,.12))}50%{filter:drop-shadow(0 5px 10px rgba(150,90,255,.28))}}
+svg{transform-origin:50% 50%;animation:premiumFloat 5.5s ease-in-out infinite,premiumGlow 4.5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){svg{animation:none}}
+</style>
 <title id="t">Animated AI-inspired gradient orb</title><desc id="d">A glowing blue, violet and cyan glass-like orb with animated orbit rings.</desc>
 <defs>
  <radialGradient id="core" cx="35%" cy="28%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".98"/><stop offset=".16" stop-color="#a5f3fc"/><stop offset=".42" stop-color="#6366f1"/><stop offset=".72" stop-color="#7c3aed"/><stop offset="1" stop-color="#111827"/></radialGradient>
