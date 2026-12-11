@@ -2,11 +2,15 @@
 <title id="title">3D animated education profile</title>
 <desc id="desc">A floating graduation cap, diploma and glowing academic achievement badge in the existing blue, purple and cyan palette.</desc>
 <defs>
+ <linearGradient id="gemini" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ecbff"/><stop offset=".24" stop-color="#f5a6c8"/><stop offset=".5" stop-color="#ffe08a"/><stop offset=".76" stop-color="#9be7c4"/><stop offset="1" stop-color="#8ecbff"/></linearGradient>
+ <filter id="softGeminiGlow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b45"/><stop offset=".52" stop-color="#312e81"/><stop offset="1" stop-color="#075985"/></linearGradient>
  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".52" stop-color="#6366f1"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff6ff"/><stop offset="1" stop-color="#bfdbfe"/></linearGradient>
  <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <style>
+ .gemini-border{animation:geminiPulse 5s ease-in-out infinite}
+ @keyframes geminiPulse{0%,100%{opacity:.82}50%{opacity:1}}
  .float{transform-box:fill-box;transform-origin:center;animation:float 4s ease-in-out infinite}
  .cap{transform-box:fill-box;transform-origin:center;animation:tilt 5s ease-in-out infinite}
  
@@ -15,7 +19,7 @@
  }
  </style>
 </defs>
-<rect x="2" y="2" width="996" height="276" rx="24" fill="url(#bg)" stroke="url(#blue)" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="276" rx="24" fill="url(#bg)" stroke="url(#gemini)" stroke-width="3" class="gemini-border" filter="url(#softGeminiGlow)"/>
 <circle cx="145" cy="136" r="105" fill="#22d3ee" opacity=".08"/>
 <g class="float" filter="url(#shadow)">
  <path d="M88 118 L145 91 L202 118 L145 145Z" fill="url(#blue)" stroke="#bfdbfe" stroke-width="2"/>
